@@ -1,0 +1,642 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikalar - Fensel Yapı | Çelik Dilatasyon Profilleri</title>
+    <meta name="description"
+        content="Fensel Yapı kalite belgeleri ve sertifikaları. ISO 9001, TSE, CE ve ISO 14001 belgelerimizle uluslararası standartlarda Üretim.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* ===== Page Hero ===== */
+        .arsenal-page-hero {
+            background: linear-gradient(135deg, rgba(13, 21, 32, 0.95) 0%, rgba(30, 40, 55, 0.9) 100%), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop') center/cover no-repeat;
+            padding: 160px 0 100px;
+            text-align: center;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .arsenal-page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(0, 147, 8, 0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .arsenal-page-title {
+            font-family: var(--font-heading);
+            font-size: clamp(36px, 5vw, 60px);
+            color: var(--arsenal-white);
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .arsenal-page-title span {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenal-page-subtitle {
+            font-size: 18px;
+            color: var(--arsenal-gray-400);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== Certifications Section ===== */
+        .arsenal-certs-section {
+            padding: 100px 0;
+            background: var(--arsenal-gray-100);
+        }
+
+        .arsenal-certs-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .arsenal-section-title {
+            font-family: var(--font-heading);
+            font-size: 40px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-section-subtitle {
+            font-size: 17px;
+            color: var(--arsenal-gray-600);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .arsenal-certs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .arsenal-cert-card {
+            background: var(--arsenal-white);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: var(--arsenal-shadow-sm);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .arsenal-cert-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--arsenal-primary);
+            box-shadow: var(--arsenal-shadow-lg);
+        }
+
+        .arsenal-cert-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--arsenal-primary), #ff4d4d);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            color: white;
+            margin-bottom: 24px;
+        }
+
+        .arsenal-cert-badge {
+            background: var(--arsenal-secondary);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .arsenal-cert-name {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 12px;
+        }
+
+        .arsenal-cert-full-name {
+            font-size: 16px;
+            color: var(--arsenal-gray-600);
+            margin-bottom: 20px;
+        }
+
+        .arsenal-cert-desc {
+            font-size: 15px;
+            color: var(--arsenal-gray-500);
+            line-height: 1.7;
+        }
+
+        /* ===== Whş Certifications Section ===== */
+        .arsenal-whş-section {
+            padding: 100px 0;
+            background: var(--arsenal-gradient-dark);
+        }
+
+        .arsenal-whş-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-whş-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .arsenal-whş-title {
+            font-family: var(--font-heading);
+            font-size: 40px;
+            color: var(--arsenal-white);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-whş-subtitle {
+            font-size: 17px;
+            color: var(--arsenal-gray-400);
+        }
+
+        .arsenal-whş-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .arsenal-whş-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-whş-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .arsenal-whş-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--arsenal-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+            margin: 0 auto 20px;
+        }
+
+        .arsenal-whş-name {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            color: var(--arsenal-white);
+            margin-bottom: 12px;
+        }
+
+        .arsenal-whş-text {
+            font-size: 15px;
+            color: var(--arsenal-gray-400);
+            line-height: 1.6;
+        }
+
+        /* ===== CTA Section ===== */
+        .arsenal-cta-section {
+            padding: 80px 0;
+            background: var(--arsenal-white);
+            text-align: center;
+        }
+
+        .arsenal-cta-box {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px;
+            background: var(--arsenal-gray-100);
+            border-radius: 24px;
+        }
+
+        .arsenal-cta-title {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-cta-text {
+            font-size: 18px;
+            color: var(--arsenal-gray-600);
+            margin-bottom: 30px;
+        }
+
+        .arsenal-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--arsenal-primary);
+            color: white;
+            padding: 16px 36px;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-cta-btn:hover {
+            background: #c41b22;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 147, 8, 0.3);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1024px) {
+            .arsenal-whş-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .arsenal-certs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .arsenal-whş-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .arsenal-cta-box {
+                padding: 40px 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div id="arsenalscaffold-topbar">
+        <div class="arsenalscaffold-topbar-container">
+            <div class="arsenalscaffold-topbar-left">
+                <a href="tel:+905325932706" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0532 593 27 06</span>
+                </a>
+                <a href="tel:+905443250875" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0544 325 08 75</span>
+                </a>
+                <span class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Pzt - Cmt: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="arsenalscaffold-topbar-right">
+                <div class="arsenalscaffold-social-links">
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="arsenalscaffold-header">
+        <div class="arsenalscaffold-header-container">
+            <a href="index.html" class="arsenalscaffold-logo"
+                style="font-family: 'Inter', sans-serif; font-weight: 800; font-size: 24px; color: #000; text-decoration: none;">
+                Çelik Dilatasyon
+            </a>
+
+            <nav class="arsenalscaffold-nav">
+                <ul class="arsenalscaffold-nav-list">
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="index.html" class="arsenalscaffold-nav-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="about.html" class="arsenalscaffold-nav-link">Hakkımızda</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="referanslar.html" class="arsenalscaffold-nav-link">Referanslar</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="sertifikalar.html" class="arsenalscaffold-nav-link active">Sertifikalar</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="blog.html" class="arsenalscaffold-nav-link">Blog</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="contact.html" class="arsenalscaffold-nav-link">İletişim</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="arsenalscaffold-header-actions">
+                <a href="contact.html" class="arsenalscaffold-cta-btn">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Teklif Al</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="arsenal-page-hero">
+        <h1 class="arsenal-page-title">Sertifikalarımız</h1>
+        <p class="arsenal-page-subtitle">
+            Uluslararası standartlarda kalite belgelerimiz ile güvenilir ÇÖzÜmler sunuyoruz
+        </p>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="arsenal-certs-section">
+        <div class="arsenal-certs-container">
+            <div class="arsenal-section-header">
+                <h2 class="arsenal-section-title">Kalite Belgelerimiz</h2>
+                <p class="arsenal-section-subtitle">
+                    oretim sÜreÇlerimizde uluslararası standartlara uşumu belgeleyen sertifikalarımız
+                </p>
+            </div>
+
+            <div class="arsenal-certs-grid">
+                <!-- ISO 9001 -->
+                <div class="arsenal-cert-card">
+                    <div class="arsenal-cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <span class="arsenal-cert-badge">Kalite şÖnetimi</span>
+                    <h3 class="arsenal-cert-name">ISO 9001:2015</h3>
+                    <p class="arsenal-cert-full-name">Kalite şÖnetim Sistemi</p>
+                    <p class="arsenal-cert-desc">
+                        oretim sÜreÇlerimizin uluslararası kalite standartlarına uygunluşunu belgeleyen,
+                        mÜşteri memnuniyetini Ön planda tutan kalite şÖnetim sistemi sertifikamız.
+                    </p>
+                </div>
+
+                <!-- TSE -->
+                <div class="arsenal-cert-card">
+                    <div class="arsenal-cert-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <span class="arsenal-cert-badge">TÜrk Standartları</span>
+                    <h3 class="arsenal-cert-name">TSE</h3>
+                    <p class="arsenal-cert-full-name">TÜrk Standartları EnstitÜsÜ</p>
+                    <p class="arsenal-cert-desc">
+                        Ürünlerimizin TÜrk Standartları EnstitÜsÜ tarafından belirlenen ulusal standartlara
+                        uygunluşunu belgeleyen ve güvenilirlişi tescilleyen belgemiz.
+                    </p>
+                </div>
+
+                <!-- CE -->
+                <div class="arsenal-cert-card">
+                    <div class="arsenal-cert-icon">
+                        <i class="fas fa-euro-sign"></i>
+                    </div>
+                    <span class="arsenal-cert-badge">Avrupa Standartları</span>
+                    <h3 class="arsenal-cert-name">CE</h3>
+                    <p class="arsenal-cert-full-name">Conformité Européenne</p>
+                    <p class="arsenal-cert-desc">
+                        Ürünlerimizin Avrupa Birlişi Sağlık, güvenlik ve Çevre koruma standartlarına
+                        uygunluşunu gÖsteren ve Avrupa pazarına girişi saşlaşan belgemiz.
+                    </p>
+                </div>
+
+                <!-- ISO 14001 -->
+                <div class="arsenal-cert-card">
+                    <div class="arsenal-cert-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <span class="arsenal-cert-badge">?evre şÖnetimi</span>
+                    <h3 class="arsenal-cert-name">ISO 14001:2015</h3>
+                    <p class="arsenal-cert-full-name">?evre şÖnetim Sistemi</p>
+                    <p class="arsenal-cert-desc">
+                        ?evresel performansımızı sÜrekli işileştirme taahhÜdÜmÜzÜ belgeleyen,
+                        sÜrdÜrÜlebilir Üretim anlaşışımızı şansıtan Çevre şÖnetim sistemi sertifikamız.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Whş Certifications Section -->
+    <section class="arsenal-whş-section">
+        <div class="arsenal-whş-container">
+            <div class="arsenal-whş-header">
+                <h2 class="arsenal-whş-title">Sertifikalar Neden -nemli?</h2>
+                <p class="arsenal-whş-subtitle">Sertifikalı Ürünler tercih etmenin avantajları</p>
+            </div>
+
+            <div class="arsenal-whş-grid">
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">güvenilirlik</h3>
+                    <p class="arsenal-whş-text">
+                        Başımsız kuruluşlar tarafından denetlenen Üretim sÜreÇleri,
+                        Ürün kalitesi konusunda güvence saşlar.
+                    </p>
+                </div>
+
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">Kalite Garantisi</h3>
+                    <p class="arsenal-whş-text">
+                        Uluslararası standartlara uygun Üretim, tutarlı ve
+                        yüksek kaliteli Ürünler anlamına gelir.
+                    </p>
+                </div>
+
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">MÜşteri Memnuniyeti</h3>
+                    <p class="arsenal-whş-text">
+                        Kalite şÖnetim sistemleri, mÜşteri beklentilerinin
+                        karYılanmasını ve sÜrekli işileşmeşi hedefler.
+                    </p>
+                </div>
+
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">Uluslararası GeÇerlilik</h3>
+                    <p class="arsenal-whş-text">
+                        CE ve ISO sertifikaları, Ürünlerin dÜnşa genelinde
+                        kabul Görmesini saşlar.
+                    </p>
+                </div>
+
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">?evre Dostu</h3>
+                    <p class="arsenal-whş-text">
+                        ?evre şÖnetim sertifikaları, sÜrdÜrÜlebilir ve
+                        Çevre dostu Üretim sÜreÇlerini garanti eder.
+                    </p>
+                </div>
+
+                <div class="arsenal-whş-card">
+                    <div class="arsenal-whş-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="arsenal-whş-name">şasal Uşumluluk</h3>
+                    <p class="arsenal-whş-text">
+                        Gerekli sertifikalar, proje ihalelerinde ve
+                        resmi işlerde zorunlu olabilir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="arsenal-cta-section">
+        <div class="arsenal-cta-box">
+            <h2 class="arsenal-cta-title">Sertifikalı Ürünlerimizle Projenizi güvence Altına Alın</h2>
+            <p class="arsenal-cta-text">
+                Kalite belgelerimiz ve referanslarımız hakkında detaşlı bilgi almak için bizimle iletişime geÇin.
+            </p>
+            <a href="contact.html" class="arsenal-cta-btn">
+                <i class="fas fa-phone"></i>
+                <span>Bizimle İletişime GeÇin</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="arsenalscaffold-footer">
+        <div class="arsenalscaffold-footer-container">
+            <div class="arsenalscaffold-footer-brand">
+                <a href="index.html" class="arsenalscaffold-footer-logo">
+                    <div class="arsenalscaffold-footer-logo-text">
+                        Çelik Dilatasyon
+                    </div>
+                </a>
+                <p class="arsenalscaffold-footer-desc">
+                    2003 Yılından beri Endüstriyel zeminler için Çelik Dilatasyon profilleri, zemin tamir epoksileri, su
+                    ve Yangın Yalıtımı ÇÖzÜmleri Üretişoruz.
+                </p>
+                <div class="arsenalscaffold-footer-social">
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Hızlı Erişim</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="index.html" class="arsenalscaffold-footer-link">Ana
+                            sağfa</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="about.html"
+                            class="arsenalscaffold-footer-link">Hakkımızda</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="referanslar.html"
+                            class="arsenalscaffold-footer-link">Referanslar</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="sertifikalar.html"
+                            class="arsenalscaffold-footer-link">Sertifikalar</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="contact.html"
+                            class="arsenalscaffold-footer-link">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Ürünlerimiz</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="#" class="arsenalscaffold-footer-link">Çelik
+                            Dilatasyon Profilleri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="#" class="arsenalscaffold-footer-link">Zemin Tamir
+                            Epoksileri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="#" class="arsenalscaffold-footer-link">Su
+                            Yalıtımı</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="#" class="arsenalscaffold-footer-link">Yangın
+                            Yalıtımı</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">İletişim</h4>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Adres</strong>
+                        <span>İkitelli O.S.B. SefakÖş San. Sit. 4.Blok No:28<br>Başakyehir / İstanbul</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Telefon</strong>
+                        <span>0532 593 27 06 / 0544 325 08 75</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>E-mail</strong>
+                        <span>info@celikDilatasyonprofili.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="arsenalscaffold-footer-bottom">
+            <p>&copy; 2024 Fensel Yapı San. ve Tic. Ltd. Şti. TÜm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

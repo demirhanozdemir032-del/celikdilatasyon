@@ -1,0 +1,812 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çatlak-Kırık Zemin Tamir Epoksileri - Fensel Yapı</title>
+    <meta name="description"
+        content="Endüstriyel zeminler için Çatlak ve kırık zemin tamir epoksileri. Hasar GörmÜş beton zeminlerin onarımı için yüksek performanslı ÇÖzÜmler.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* ===== Breadcrumb ===== */
+        .arsenal-breadcrumb {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 16px 0;
+            margin-top: 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .arsenal-breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .arsenal-breadcrumb a {
+            color: var(--arsenal-gray-600);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-breadcrumb a:hover {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenal-breadcrumb span {
+            color: var(--arsenal-gray-400);
+            font-size: 14px;
+        }
+
+        .arsenal-breadcrumb-current {
+            color: var(--arsenal-secondary) !important;
+            font-weight: 600;
+        }
+
+        /* ===== Product Hero ===== */
+        .arsenal-product-hero {
+            background:
+                linear-gradient(135deg, rgba(13, 21, 32, 0.97) 0%, rgba(40, 50, 60, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80') center/cover no-repeat;
+            padding: 100px 0 120px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenal-product-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(ellipse at 20% 30%, rgba(0, 147, 8, 0.2) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(30, 60, 90, 0.3) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .arsenal-product-hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: linear-gradient(to top, rgba(13, 21, 32, 0.8), transparent);
+            pointer-events: none;
+        }
+
+        .arsenal-product-hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .arsenal-product-hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--arsenal-white);
+            margin-bottom: 24px;
+            line-height: 1.1;
+            text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .arsenal-product-hero-content h1 span {
+            color: var(--arsenal-primary);
+            display: block;
+        }
+
+        .arsenal-product-hero-content p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 36px;
+            max-width: 540px;
+        }
+
+        .arsenal-product-hero-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .arsenal-product-hero-feature {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 14px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--arsenal-white);
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-product-hero-feature:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .arsenal-product-hero-feature i {
+            color: var(--arsenal-primary);
+            font-size: 18px;
+        }
+
+        .arsenal-product-hero-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .arsenal-product-hero-icon {
+            width: 320px;
+            height: 320px;
+            background: linear-gradient(135deg, rgba(0, 147, 8, 0.15) 0%, rgba(0, 147, 8, 0.05) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 140px;
+            color: var(--arsenal-primary);
+            position: relative;
+            animation: pulse 3s ease-in-out infinite;
+            box-shadow:
+                0 0 80px rgba(0, 147, 8, 0.2),
+                inset 0 0 60px rgba(0, 147, 8, 0.1);
+        }
+
+        .arsenal-product-hero-icon::before {
+            content: '';
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            border: 2px solid rgba(0, 147, 8, 0.2);
+            border-radius: 50%;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.03);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ===== Content Section ===== */
+        .arsenal-content-section {
+            padding: 100px 0;
+            background: var(--arsenal-white);
+        }
+
+        .arsenal-content-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .arsenal-section-title {
+            font-family: var(--font-heading);
+            font-size: 40px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-section-subtitle {
+            font-size: 17px;
+            color: var(--arsenal-gray-600);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .arsenal-content-text {
+            font-size: 17px;
+            color: var(--arsenal-gray-700);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .arsenal-content-list {
+            padding: 0;
+            margin: 0 0 30px;
+            list-style: none;
+        }
+
+        .arsenal-content-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--arsenal-gray-200);
+        }
+
+        .arsenal-content-list li:last-child {
+            border-bottom: none;
+        }
+
+        .arsenal-content-list li i {
+            color: var(--arsenal-primary);
+            font-size: 20px;
+            margin-top: 2px;
+        }
+
+        .arsenal-content-list li span {
+            font-size: 16px;
+            color: var(--arsenal-gray-700);
+        }
+
+        /* ===== Features Grid ===== */
+        .arsenal-features-section {
+            padding: 100px 0;
+            background: var(--arsenal-gray-100);
+        }
+
+        .arsenal-features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .arsenal-feature-card {
+            text-align: center;
+            padding: 40px 24px;
+            background: var(--arsenal-white);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            box-shadow: var(--arsenal-shadow-sm);
+        }
+
+        .arsenal-feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--arsenal-shadow-md);
+        }
+
+        .arsenal-feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--arsenal-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: white;
+            margin: 0 auto 20px;
+        }
+
+        .arsenal-feature-title {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 10px;
+        }
+
+        .arsenal-feature-text {
+            font-size: 14px;
+            color: var(--arsenal-gray-600);
+            line-height: 1.6;
+        }
+
+        /* ===== CTA Section ===== */
+        .arsenal-cta-section {
+            padding: 80px 24px;
+            background: var(--arsenal-gradient-dark);
+            text-align: center;
+        }
+
+        .arsenal-cta-title {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            color: var(--arsenal-white);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-cta-text {
+            font-size: 18px;
+            color: var(--arsenal-gray-400);
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .arsenal-cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .arsenal-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--arsenal-primary);
+            color: white;
+            padding: 18px 36px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 17px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-cta-btn:hover {
+            background: #c41b22;
+            transform: translateY(-3px);
+        }
+
+        .arsenal-cta-btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .arsenal-cta-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1024px) {
+            .arsenal-product-hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .arsenal-product-hero-features {
+                justify-content: center;
+            }
+
+            .arsenal-product-hero-image {
+                display: none;
+            }
+
+            .arsenal-features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .arsenal-features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div id="arsenalscaffold-topbar">
+        <div class="arsenalscaffold-topbar-container">
+            <div class="arsenalscaffold-topbar-left">
+                <a href="tel:+905325932706" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0532 593 27 06</span>
+                </a>
+                <a href="tel:+905443250875" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0544 325 08 75</span>
+                </a>
+                <span class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Pzt - Cmt: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="arsenalscaffold-topbar-right">
+                <div class="arsenalscaffold-social-links">
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="arsenalscaffold-header">
+        <div class="arsenalscaffold-header-container">
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 48px; width: auto;">
+            </a>
+
+            <nav class="arsenalscaffold-nav">
+                <ul class="arsenalscaffold-nav-list">
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="index.html" class="arsenalscaffold-nav-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Ürünlerimiz
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Products Mega Menu -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-mega-products">
+                            <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-road"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Çelik Dilatasyon</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Zemin profilleri</div>
+                                </div>
+                            </a>
+                            <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tools"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Zemin Tamiri</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Epoksi Çözümler</div>
+                                </div>
+                            </a>
+                            <a href="su-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tint-slash"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Su Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">İzolasyon sistemleri</div>
+                                </div>
+                            </a>
+                            <a href="yangin-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-fire"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Yangın Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Koruyucu bariyerler</div>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="about.html" class="arsenalscaffold-nav-link">Hakkımızda</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="referanslar.html" class="arsenalscaffold-nav-link">Referanslar</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="blog.html" class="arsenalscaffold-nav-link">Blog</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="contact.html" class="arsenalscaffold-nav-link">İletişim</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="arsenalscaffold-header-actions">
+                <a href="contact.html" class="arsenalscaffold-cta-btn">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Teklif Al</span>
+                </a>
+                <button class="arsenalscaffold-mobile-toggle" id="arsenalscaffold-mobile-trigger">
+                    <div class="arsenalscaffold-hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="arsenal-breadcrumb">
+        <div class="arsenal-breadcrumb-container">
+            <a href="index.html">Anasayfa</a>
+            <span>/</span>
+            <span class="arsenal-breadcrumb-current">Zemin Tamir Epoksileri</span>
+        </div>
+    </nav>
+
+    <!-- Product Hero -->
+    <section class="arsenal-product-hero">
+        <div class="arsenal-product-hero-container">
+            <div class="arsenal-product-hero-content">
+                <h1><span>Çatlak-Kırık</span> Zemin Tamir Epoksileri</h1>
+                <p>
+                    Endüstriyel zeminlerde oluşan çatlak ve kırıkların onarımı için yüksek performanslı epoksi bazlı
+                    tamir malzemeleri. Profesyonel ekiplerimiz ile kalıcı çözümler sunuyoruz.
+                </p>
+                <div class="arsenal-product-hero-features">
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-tools"></i>
+                        <span>Epoksi Bazlı</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Yüksek Dayanım</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Hızlı Kuruma</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Kalıcı Çözüm</span>
+                    </div>
+                </div>
+            </div>
+            <div class="arsenal-product-hero-image">
+                <div class="arsenal-product-hero-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="arsenal-content-section">
+        <div class="arsenal-content-container">
+            <div class="arsenal-section-header">
+                <h2 class="arsenal-section-title">Zemin Tamir Çözümleri</h2>
+                <p class="arsenal-section-subtitle">
+                    Hasar görmüş beton zeminlerinizi yeniden kullanılabilir hale getiriyoruz
+                </p>
+            </div>
+
+            <p class="arsenal-content-text">
+                Endüstriyel zeminlerde ağır yük trafiği, sıcaklık deşişimleri ve zaman içinde oluşan aşınmalar Çatlak ve
+                kırıklara neden olabilir. Fensel Yapı olarak, bu tÜr hasarları kalıcı yekilde onarmak için yüksek
+                performanslı epoksi bazlı tamir malzemeleri kullanışoruz.
+            </p>
+
+            <ul class="arsenal-content-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Çatlak Dolgu Epoksileri:</strong> İnce ve orta kalınlıktaki Çatlaklar için akışkan
+                        epoksi formulasşonları.</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Kırık Beton Onarım Malzemeleri:</strong> Kırılmış ve parÇalanmış beton ğÜzeşlerin
+                        yeniden Yapılandırılması için Özel harÇlar.</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Derz Dolgu Sistemleri:</strong> Dilatasyon derzlerinin onarımı ve yenilenmesi için
+                        esnek dolgu malzemeleri.</span>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Zemin güçlendirme:</strong> Zaşıflamış beton ğÜzeşlerin güçlendirilmesi için
+                        penetrantlar ve sertleştiriciler.</span>
+                </li>
+            </ul>
+
+            <p class="arsenal-content-text">
+                MÜşterilerimiz için en uygun Ürünleri seÇip, uzman ekiplerimiz ile uşguluşoruz. Gerekli testleri
+                şaptıktan sonra teslimini Yapışoruz. Doşru ÇÖzÜmler için lÜtfen iletişime geÇiniz.
+            </p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="arsenal-features-section">
+        <div class="arsenal-features-container">
+            <div class="arsenal-section-header">
+                <h2 class="arsenal-section-title">Avantajlarımız</h2>
+                <p class="arsenal-section-subtitle">Neden bizi tercih etmelisiniz?</p>
+            </div>
+
+            <div class="arsenal-features-grid">
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">yüksek Kalite Malzeme</h3>
+                    <p class="arsenal-feature-text">sektörÜn Önde gelen markalarından temin edilen A+ kalite epoksi ve
+                        tamir malzemeleri.</p>
+                </div>
+
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">Uzman Uygulama Ekibi</h3>
+                    <p class="arsenal-feature-text">20+ Yıllık deneyimli ustalarımız ile Profesyonel Uygulama garantisi.
+                    </p>
+                </div>
+
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">Garanti</h3>
+                    <p class="arsenal-feature-text">Uygulama sonrası garanti ile uzun ÖmürlÜ ve kalıcı ÇÖzÜmler.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="arsenal-cta-section">
+        <h2 class="arsenal-cta-title">ocretsiz Keşif ve Analiz</h2>
+        <p class="arsenal-cta-text">
+            Zemininizin durumunu yerinde analiz edip size en uygun ÇÖzÜmÜ sunalım.
+        </p>
+        <div class="arsenal-cta-buttons">
+            <a href="contact.html" class="arsenal-cta-btn">
+                <i class="fas fa-phone"></i>
+                <span>Keşif İste</span>
+            </a>
+            <a href="urunler.html" class="arsenal-cta-btn arsenal-cta-btn-secondary">
+                <i class="fas fa-arrow-left"></i>
+                <span>TÜm Ürünler</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="arsenalscaffold-footer">
+        <div class="arsenalscaffold-footer-container">
+            <div class="arsenalscaffold-footer-brand">
+                <a href="index.html" class="arsenalscaffold-footer-logo">
+                    <img src="assets/images/logo.png" alt="Çelik Dilatasyon"
+                        style="height: 48px; width: auto; margin-bottom: 16px;">
+                </a>
+                <p class="arsenalscaffold-footer-desc">
+                    2003 Yılından beri endüstriyel zeminler için çelik dilatasyon profilleri, zemin tamir epoksileri, su
+                    ve yangın yalıtımı çözümleri üretiyoruz.
+                </p>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Hızlı Erişim</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="index.html"
+                            class="arsenalscaffold-footer-link">Anasayfa</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="about.html"
+                            class="arsenalscaffold-footer-link">Hakkımızda</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="referanslar.html"
+                            class="arsenalscaffold-footer-link">Referanslar</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="blog.html"
+                            class="arsenalscaffold-footer-link">Blog</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="contact.html"
+                            class="arsenalscaffold-footer-link">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">İletişim</h4>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Adres</strong>
+                        <span>İkitelli O.S.B. Sefaköy San. Sit. 4.Blok No:28<br>Başakşehir / İstanbul</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Telefon</strong>
+                        <span>0532 593 27 06 / 0544 325 08 75</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="arsenalscaffold-footer-bottom">
+            <p>&copy; 2024 Fensel Yapı San. ve Tic. Ltd. Şti. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="arsenalscaffold-mobile-menu" id="arsenalscaffold-mobile-menu">
+        <div class="arsenalscaffold-mobile-menu-header">
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 40px; width: auto;">
+            </a>
+            <button class="arsenalscaffold-mobile-close" id="arsenalscaffold-mobile-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="arsenalscaffold-mobile-nav-list">
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="index.html" class="arsenalscaffold-mobile-nav-link">Ana Sayfa</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Ürünlerimiz
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-road"></i> Çelik Dilatasyon</a>
+                    <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-tools"></i> Zemin Tamiri</a>
+                    <a href="su-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i class="fas fa-water"></i>
+                        Su Yalıtımı</a>
+                    <a href="yangin-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-fire-extinguisher"></i> Yangın Yalıtımı</a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="about.html" class="arsenalscaffold-mobile-nav-link">Hakkımızda</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="referanslar.html" class="arsenalscaffold-mobile-nav-link">Referanslar</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="blog.html" class="arsenalscaffold-mobile-nav-link">Blog</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="contact.html" class="arsenalscaffold-mobile-nav-link">İletişim</a>
+            </li>
+        </ul>
+        <a href="contact.html" class="arsenalscaffold-mobile-cta">
+            <i class="fas fa-file-alt"></i>
+            <span>Teklif Al</span>
+        </a>
+        <div class="arsenalscaffold-mobile-contact">
+            <a href="tel:+905325932706" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0532 593 27 06</span>
+            </a>
+            <a href="tel:+905443250875" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0544 325 08 75</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

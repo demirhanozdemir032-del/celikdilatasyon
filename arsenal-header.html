@@ -1,0 +1,1790 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsenal Scaffold - Premium Header Design</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ============================================
+           ARSENAL SCAFFOLD - ENTERPRISE HEADER
+           Premium Mega Menu Navigation System
+           ============================================ */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Arsenal Brand Colors */
+            --arsenal-primary: #FF6B00;
+            --arsenal-primary-dark: #E55A00;
+            --arsenal-primary-light: #FF8533;
+            --arsenal-secondary: #1A2B4A;
+            --arsenal-secondary-light: #2A3F5F;
+            --arsenal-accent: #00B4D8;
+            --arsenal-dark: #0D1520;
+            --arsenal-gray-100: #F8FAFC;
+            --arsenal-gray-200: #E2E8F0;
+            --arsenal-gray-300: #CBD5E1;
+            --arsenal-gray-400: #94A3B8;
+            --arsenal-gray-500: #64748B;
+            --arsenal-gray-600: #475569;
+            --arsenal-white: #FFFFFF;
+
+            /* Gradients */
+            --arsenal-gradient-primary: linear-gradient(135deg, #FF6B00 0%, #FF8533 100%);
+            --arsenal-gradient-dark: linear-gradient(180deg, #1A2B4A 0%, #0D1520 100%);
+            --arsenal-gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+
+            /* Shadows */
+            --arsenal-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --arsenal-shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+            --arsenal-shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.15);
+            --arsenal-shadow-glow: 0 0 30px rgba(255, 107, 0, 0.3);
+
+            /* Transitions */
+            --arsenal-transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            --arsenal-transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --arsenal-transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--arsenal-gray-100);
+            min-height: 200vh;
+        }
+
+        /* ============================================
+           TOP BAR - Contact & Social
+           ============================================ */
+
+        #arsenalscaffold-topbar {
+            background: var(--arsenal-gradient-dark);
+            padding: 10px 0;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .arsenalscaffold-topbar-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .arsenalscaffold-topbar-left {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .arsenalscaffold-topbar-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--arsenal-gray-300);
+            font-size: 13px;
+            font-weight: 400;
+            text-decoration: none;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-topbar-item:hover {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-topbar-item i {
+            color: var(--arsenal-primary);
+            font-size: 14px;
+        }
+
+        .arsenalscaffold-topbar-right {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .arsenalscaffold-social-links {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .arsenalscaffold-social-link {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: var(--arsenal-gray-400);
+            font-size: 14px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-social-link:hover {
+            background: var(--arsenal-primary);
+            border-color: var(--arsenal-primary);
+            color: var(--arsenal-white);
+            transform: translateY(-2px);
+        }
+
+        .arsenalscaffold-lang-selector {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: var(--arsenal-gray-300);
+            font-size: 13px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-lang-selector:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .arsenalscaffold-lang-selector img {
+            width: 18px;
+            height: 12px;
+            object-fit: cover;
+            border-radius: 2px;
+        }
+
+        /* ============================================
+           MAIN HEADER
+           ============================================ */
+
+        #arsenalscaffold-header {
+            background: var(--arsenal-white);
+            position: stickş;
+            top: 0;
+            z-index: 1000;
+            transition: var(--arsenal-transition-normal);
+        }
+
+        #arsenalscaffold-header.arsenalscaffold-scrolled {
+            box-shadow: var(--arsenal-shadow-lg);
+        }
+
+        #arsenalscaffold-header.arsenalscaffold-scrolled .arsenalscaffold-header-container {
+            padding: 12px 40px;
+        }
+
+        .arsenalscaffold-header-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 18px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: var(--arsenal-transition-normal);
+        }
+
+        /* Logo */
+        .arsenalscaffold-logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .arsenalscaffold-logo-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--arsenal-gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--arsenal-shadow-glow);
+        }
+
+        .arsenalscaffold-logo-icon::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: rotate(45deg);
+            animation: arsenalscaffold-shine 3s infinite;
+        }
+
+        @keyframes arsenalscaffold-shine {
+            0% {
+                transform: translateX(-100%) rotate(45deg);
+            }
+
+            100% {
+                transform: translateX(100%) rotate(45deg);
+            }
+        }
+
+        .arsenalscaffold-logo-icon svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--arsenal-white);
+            position: relative;
+            z-index: 1;
+        }
+
+        .arsenalscaffold-logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .arsenalscaffold-logo-brand {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--arsenal-secondary);
+            line-height: 1;
+            letter-spacing: -0.5px;
+        }
+
+        .arsenalscaffold-logo-brand span {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-logo-tagline {
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--arsenal-gray-500);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 3px;
+        }
+
+        /* ============================================
+           MAIN NAVIGATION
+           ============================================ */
+
+        .arsenalscaffold-nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .arsenalscaffold-nav-list {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 8px;
+        }
+
+        .arsenalscaffold-nav-item {
+            position: relative;
+        }
+
+        .arsenalscaffold-nav-link {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 18px;
+            color: var(--arsenal-secondary);
+            font-size: 15px;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: var(--arsenal-transition-fast);
+            position: relative;
+        }
+
+        .arsenalscaffold-nav-link::before {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 18px;
+            right: 18px;
+            height: 2px;
+            background: var(--arsenal-primary);
+            transform: scaleX(0);
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-nav-link:hover {
+            color: var(--arsenal-primary);
+            background: rgba(255, 107, 0, 0.05);
+        }
+
+        .arsenalscaffold-nav-link:hover::before {
+            transform: scaleX(1);
+        }
+
+        .arsenalscaffold-nav-link i {
+            font-size: 10px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-nav-item:hover .arsenalscaffold-nav-link i {
+            transform: rotate(180deg);
+        }
+
+        /* ============================================
+           MEGA MENU
+           ============================================ */
+
+        .arsenalscaffold-mega-menu {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%) translateY(10px);
+            background: var(--arsenal-white);
+            border-radius: 20px;
+            box-shadow: var(--arsenal-shadow-lg);
+            padding: 30px;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--arsenal-transition-normal);
+            z-index: 1000;
+            border: 1px solid var(--arsenal-gray-200);
+        }
+
+        .arsenalscaffold-nav-item:hover .arsenalscaffold-mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Products Mega Menu */
+        .arsenalscaffold-mega-products {
+            width: 900px;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+        }
+
+        .arsenalscaffold-mega-sidebar {
+            background: var(--arsenal-gray-100);
+            border-radius: 16px;
+            padding: 20px;
+        }
+
+        .arsenalscaffold-mega-sidebar-title {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--arsenal-gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .arsenalscaffold-mega-categorş {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mega-categorş:hover,
+        .arsenalscaffold-mega-categorş.active {
+            background: var(--arsenal-white);
+            box-shadow: var(--arsenal-shadow-sm);
+        }
+
+        .arsenalscaffold-mega-categorş:hover .arsenalscaffold-mega-cat-icon,
+        .arsenalscaffold-mega-categorş.active .arsenalscaffold-mega-cat-icon {
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-mega-cat-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--arsenal-white);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-primary);
+            font-size: 16px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mega-cat-text {
+            flex: 1;
+        }
+
+        .arsenalscaffold-mega-cat-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--arsenal-secondary);
+        }
+
+        .arsenalscaffold-mega-cat-count {
+            font-size: 12px;
+            color: var(--arsenal-gray-500);
+        }
+
+        .arsenalscaffold-mega-content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .arsenalscaffold-mega-product {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: var(--arsenal-transition-fast);
+            border: 1px solid transparent;
+        }
+
+        .arsenalscaffold-mega-product:hover {
+            background: var(--arsenal-gray-100);
+            border-color: var(--arsenal-gray-200);
+        }
+
+        .arsenalscaffold-mega-product-img {
+            width: 60px;
+            height: 60px;
+            background: var(--arsenal-gray-100);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-primary);
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .arsenalscaffold-mega-product:hover .arsenalscaffold-mega-product-img {
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-mega-product-info {
+            flex: 1;
+        }
+
+        .arsenalscaffold-mega-product-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--arsenal-secondary);
+            margin-bottom: 4px;
+        }
+
+        .arsenalscaffold-mega-product-desc {
+            font-size: 12px;
+            color: var(--arsenal-gray-500);
+            line-height: 1.4;
+        }
+
+        /* Services Mega Menu */
+        .arsenalscaffold-mega-services {
+            width: 750px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .arsenalscaffold-service-card {
+            padding: 25px;
+            border-radius: 16px;
+            text-decoration: none;
+            transition: var(--arsenal-transition-fast);
+            border: 1px solid var(--arsenal-gray-200);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenalscaffold-service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--arsenal-gradient-primary);
+            transform: scaleX(0);
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-service-card:hover {
+            border-color: var(--arsenal-primary);
+            box-shadow: var(--arsenal-shadow-md);
+            transform: translateY(-5px);
+        }
+
+        .arsenalscaffold-service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .arsenalscaffold-service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--arsenal-gray-100);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-primary);
+            font-size: 24px;
+            margin-bottom: 18px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-service-card:hover .arsenalscaffold-service-icon {
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+            transform: scale(1.1);
+        }
+
+        .arsenalscaffold-service-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--arsenal-secondary);
+            margin-bottom: 8px;
+        }
+
+        .arsenalscaffold-service-desc {
+            font-size: 13px;
+            color: var(--arsenal-gray-500);
+            line-height: 1.5;
+        }
+
+        /* Simple Dropdown */
+        .arsenalscaffold-dropdown {
+            width: 280px;
+            padding: 15px;
+        }
+
+        .arsenalscaffold-dropdown-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-dropdown-item:hover {
+            background: var(--arsenal-gray-100);
+        }
+
+        .arsenalscaffold-dropdown-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--arsenal-gray-100);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-primary);
+            font-size: 16px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-dropdown-item:hover .arsenalscaffold-dropdown-icon {
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-dropdown-text {
+            flex: 1;
+        }
+
+        .arsenalscaffold-dropdown-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--arsenal-secondary);
+        }
+
+        .arsenalscaffold-dropdown-desc {
+            font-size: 12px;
+            color: var(--arsenal-gray-500);
+        }
+
+        /* ============================================
+           HEADER ACTIONS
+           ============================================ */
+
+        .arsenalscaffold-header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .arsenalscaffold-search-btn {
+            width: 46px;
+            height: 46px;
+            background: var(--arsenal-gray-100);
+            border: none;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-gray-600);
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-search-btn:hover {
+            background: var(--arsenal-secondary);
+            color: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-cta-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: var(--arsenal-transition-fast);
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenalscaffold-cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: var(--arsenal-transition-slow);
+        }
+
+        .arsenalscaffold-cta-btn:hover::before {
+            left: 100%;
+        }
+
+        .arsenalscaffold-cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
+        }
+
+        /* ============================================
+           MOBILE MENU TOGGLE
+           ============================================ */
+
+        .arsenalscaffold-mobile-toggle {
+            display: none;
+            width: 46px;
+            height: 46px;
+            background: var(--arsenal-gray-100);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            position: relative;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-toggle:hover {
+            background: var(--arsenal-secondary);
+        }
+
+        .arsenalscaffold-mobile-toggle:hover .arsenalscaffold-hamburger span {
+            background: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-hamburger {
+            width: 22px;
+            height: 16px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .arsenalscaffold-hamburger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: var(--arsenal-secondary);
+            border-radius: 2px;
+            position: absolute;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-hamburger span:nth-child(1) {
+            top: 0;
+        }
+
+        .arsenalscaffold-hamburger span:nth-child(2) {
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .arsenalscaffold-hamburger span:nth-child(3) {
+            bottom: 0;
+        }
+
+        .arsenalscaffold-mobile-toggle.active .arsenalscaffold-hamburger span:nth-child(1) {
+            top: 50%;
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        .arsenalscaffold-mobile-toggle.active .arsenalscaffold-hamburger span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .arsenalscaffold-mobile-toggle.active .arsenalscaffold-hamburger span:nth-child(3) {
+            bottom: 50%;
+            transform: translateY(50%) rotate(-45deg);
+        }
+
+        /* ============================================
+           SEARCH overlay
+           ============================================ */
+
+        .arsenalscaffold-search-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(13, 21, 32, 0.95);
+            z-index: 2000;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding-top: 15vh;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--arsenal-transition-normal);
+            backdrop-filter: blur(10px);
+        }
+
+        .arsenalscaffold-search-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .arsenalscaffold-search-container {
+            width: 100%;
+            max-width: 700px;
+            padding: 0 20px;
+            transform: translateY(-30px);
+            transition: var(--arsenal-transition-normal);
+        }
+
+        .arsenalscaffold-search-overlay.active .arsenalscaffold-search-container {
+            transform: translateY(0);
+        }
+
+        .arsenalscaffold-search-box {
+            position: relative;
+        }
+
+        .arsenalscaffold-search-input {
+            width: 100%;
+            padding: 24px 70px 24px 30px;
+            background: var(--arsenal-white);
+            border: none;
+            border-radius: 20px;
+            font-size: 18px;
+            font-family: inherit;
+            color: var(--arsenal-secondary);
+            box-shadow: var(--arsenal-shadow-lg);
+        }
+
+        .arsenalscaffold-search-input::placeholder {
+            color: var(--arsenal-gray-400);
+        }
+
+        .arsenalscaffold-search-input:focus {
+            outline: none;
+            box-shadow: var(--arsenal-shadow-lg), 0 0 0 4px rgba(255, 107, 0, 0.2);
+        }
+
+        .arsenalscaffold-search-submit {
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: var(--arsenal-gradient-primary);
+            border: none;
+            border-radius: 14px;
+            color: var(--arsenal-white);
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-search-submit:hover {
+            transform: translateY(-50%) scale(1.05);
+        }
+
+        .arsenalscaffold-search-close {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            color: var(--arsenal-white);
+            font-size: 20px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-search-close:hover {
+            background: var(--arsenal-primary);
+            border-color: var(--arsenal-primary);
+            transform: rotate(90deg);
+        }
+
+        .arsenalscaffold-search-suggestions {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .arsenalscaffold-search-tag {
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            color: var(--arsenal-white);
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-search-tag:hover {
+            background: var(--arsenal-primary);
+            border-color: var(--arsenal-primary);
+        }
+
+        /* ============================================
+           MOBILE MENU
+           ============================================ */
+
+        .arsenalscaffold-mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 400px;
+            height: 100vh;
+            background: var(--arsenal-white);
+            z-index: 1500;
+            padding: 30px;
+            overflow-y: auto;
+            transition: var(--arsenal-transition-normal);
+            box-shadow: -10px 0 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .arsenalscaffold-mobile-menu.active {
+            right: 0;
+        }
+
+        .arsenalscaffold-mobile-menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(13, 21, 32, 0.5);
+            z-index: 1400;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--arsenal-transition-normal);
+        }
+
+        .arsenalscaffold-mobile-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .arsenalscaffold-mobile-menu-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--arsenal-gray-200);
+        }
+
+        .arsenalscaffold-mobile-close {
+            width: 40px;
+            height: 40px;
+            background: var(--arsenal-gray-100);
+            border: none;
+            border-radius: 10px;
+            color: var(--arsenal-secondary);
+            font-size: 18px;
+            cursor: pointer;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-close:hover {
+            background: var(--arsenal-primary);
+            color: var(--arsenal-white);
+        }
+
+        .arsenalscaffold-mobile-nav-list {
+            list-style: none;
+        }
+
+        .arsenalscaffold-mobile-nav-item {
+            border-bottom: 1px solid var(--arsenal-gray-200);
+        }
+
+        .arsenalscaffold-mobile-nav-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 0;
+            color: var(--arsenal-secondary);
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-nav-link:hover {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-mobile-nav-link i {
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-nav-item.active .arsenalscaffold-mobile-nav-link i {
+            transform: rotate(180deg);
+        }
+
+        .arsenalscaffold-mobile-submenu {
+            display: none;
+            padding: 15px 0;
+            padding-left: 15px;
+        }
+
+        .arsenalscaffold-mobile-nav-item.active .arsenalscaffold-mobile-submenu {
+            display: block;
+        }
+
+        .arsenalscaffold-mobile-submenu-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 15px;
+            color: var(--arsenal-gray-600);
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-bottom: 5px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-submenu-item:hover {
+            background: var(--arsenal-gray-100);
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-mobile-submenu-item i {
+            width: 30px;
+            height: 30px;
+            background: var(--arsenal-gray-100);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-mobile-cta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 18px;
+            background: var(--arsenal-gradient-primary);
+            color: var(--arsenal-white);
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 14px;
+            margin-top: 30px;
+            transition: var(--arsenal-transition-fast);
+        }
+
+        .arsenalscaffold-mobile-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--arsenal-shadow-glow);
+        }
+
+        .arsenalscaffold-mobile-contact {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid var(--arsenal-gray-200);
+        }
+
+        .arsenalscaffold-mobile-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            color: var(--arsenal-gray-600);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .arsenalscaffold-mobile-contact-item i {
+            width: 36px;
+            height: 36px;
+            background: var(--arsenal-gray-100);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--arsenal-primary);
+        }
+
+        /* ============================================
+           RESPONSIVE styleS
+           ============================================ */
+
+        /* Tablet */
+        @media (max-width: 1200px) {
+
+            .arsenalscaffold-topbar-container,
+            .arsenalscaffold-header-container {
+                padding: 0 30px;
+            }
+
+            .arsenalscaffold-nav-list {
+                gap: 0;
+            }
+
+            .arsenalscaffold-nav-link {
+                padding: 12px 14px;
+                font-size: 14px;
+            }
+
+            .arsenalscaffold-mega-products {
+                width: 750px;
+            }
+
+            .arsenalscaffold-mega-services {
+                width: 650px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+
+            .arsenalscaffold-nav,
+            .arsenalscaffold-header-actions .arsenalscaffold-cta-btn {
+                display: none;
+            }
+
+            .arsenalscaffold-mobile-toggle {
+                display: block;
+            }
+
+            .arsenalscaffold-header-actions {
+                gap: 10px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .arsenalscaffold-topbar-left {
+                display: none;
+            }
+
+            .arsenalscaffold-topbar-container {
+                justify-content: flex-end;
+            }
+
+            .arsenalscaffold-topbar-container,
+            .arsenalscaffold-header-container {
+                padding: 0 20px;
+            }
+
+            .arsenalscaffold-logo-icon {
+                width: 46px;
+                height: 46px;
+            }
+
+            .arsenalscaffold-logo-icon svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .arsenalscaffold-logo-brand {
+                font-size: 22px;
+            }
+
+            .arsenalscaffold-logo-tagline {
+                font-size: 10px;
+                letter-spacing: 1.5px;
+            }
+
+            .arsenalscaffold-mobile-menu {
+                max-width: 100%;
+            }
+
+            .arsenalscaffold-search-input {
+                padding: 20px 60px 20px 20px;
+                font-size: 16px;
+            }
+
+            .arsenalscaffold-search-submit {
+                width: 44px;
+                height: 44px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .arsenalscaffold-topbar-right {
+                gap: 15px;
+            }
+
+            .arsenalscaffold-social-links {
+                display: none;
+            }
+
+            .arsenalscaffold-logo-tagline {
+                display: none;
+            }
+
+            .arsenalscaffold-search-suggestions {
+                gap: 8px;
+            }
+
+            .arsenalscaffold-search-tag {
+                padding: 8px 15px;
+                font-size: 13px;
+            }
+        }
+
+        /* ============================================
+           DEMO CONTENT AREA
+           ============================================ */
+
+        .arsenalscaffold-demo-content {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .arsenalscaffold-demo-hero {
+            background: var(--arsenal-gradient-dark);
+            border-radius: 24px;
+            padding: 80px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenalscaffold-demo-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .arsenalscaffold-demo-hero h1 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--arsenal-white);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .arsenalscaffold-demo-hero h1 span {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenalscaffold-demo-hero p {
+            font-size: 18px;
+            color: var(--arsenal-gray-400);
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .arsenalscaffold-demo-content {
+                padding: 40px 20px;
+            }
+
+            .arsenalscaffold-demo-hero {
+                padding: 50px 30px;
+            }
+
+            .arsenalscaffold-demo-hero h1 {
+                font-size: 32px;
+            }
+
+            .arsenalscaffold-demo-hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div id="arsenalscaffold-topbar">
+        <div class="arsenalscaffold-topbar-container">
+            <div class="arsenalscaffold-topbar-left">
+                <a href="tel:+902121234567" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+90 (212) 123 45 67</span>
+                </a>
+                <a href="mailto:info@arsenalscaffold.com" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@arsenalscaffold.com</span>
+                </a>
+                <span class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Pzt - Cmt: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="arsenalscaffold-topbar-right">
+                <div class="arsenalscaffold-social-links">
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="arsenalscaffold-lang-selector">
+                    <span>🇹🇷</span>
+                    <span>TR</span>
+                    <i class="fas fa-chevron-down" style="font-size: 10px;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="arsenalscaffold-header">
+        <div class="arsenalscaffold-header-container">
+            <!-- Logo -->
+            <a href="#" class="arsenalscaffold-logo">
+                <div class="arsenalscaffold-logo-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M3 21V9l9-6 9 6v12H3zm2-2h14V10l-7-4.67L5 10v9zm2-2h2v-4h6v4h2v-6H7v6zm4-4h2v4h-2v-4z" />
+                    </svg>
+                </div>
+                <div class="arsenalscaffold-logo-text">
+                    <span class="arsenalscaffold-logo-brand">Arsenal<span>Scaffold</span></span>
+                    <span class="arsenalscaffold-logo-tagline">İskele Sistemleri</span>
+                </div>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="arsenalscaffold-nav">
+                <ul class="arsenalscaffold-nav-list">
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="index.html" class="arsenalscaffold-nav-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Ürünler
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Products Mega Menu -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-mega-products">
+                            <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-road"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Çelik Dilatasyon</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Zemin profilleri</div>
+                                </div>
+                            </a>
+                            <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tools"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Zemin Tamiri</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Epoksi Çözümler</div>
+                                </div>
+                            </a>
+                            <a href="su-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tint-slash"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Su Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">İzolasyon sistemleri</div>
+                                </div>
+                            </a>
+                            <a href="yangin-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-fire"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Yangın Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Koruyucu bariyerler</div>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Hizmetler
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Services Mega Menu -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-mega-services">
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">İskele Kiralama</div>
+                                <div class="arsenalscaffold-service-desc">Projeleriniz için esnek kiralama seçenekleri
+                                </div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">İskele Satış</div>
+                                <div class="arsenalscaffold-service-desc">Kaliteli ekipman satışı ve destek</div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-hard-hat"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">Kurulum Hizmeti</div>
+                                <div class="arsenalscaffold-service-desc">Profesyonel ekip ile güvenli kurulum</div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-drafting-compass"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">Proje Tasarım</div>
+                                <div class="arsenalscaffold-service-desc">Özel iskele ÇÖzÜmleri tasarımı</div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-clipboard-check"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">Denetim & Sertifika</div>
+                                <div class="arsenalscaffold-service-desc">güvenlik denetimleri ve belgelendirme</div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-service-card">
+                                <div class="arsenalscaffold-service-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="arsenalscaffold-service-name">Eğitim</div>
+                                <div class="arsenalscaffold-service-desc">İş güvenliği ve kullanım eğitimleri</div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Kurumsal
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Corporate Dropdown -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-dropdown">
+                            <a href="#" class="arsenalscaffold-dropdown-item">
+                                <div class="arsenalscaffold-dropdown-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div class="arsenalscaffold-dropdown-text">
+                                    <div class="arsenalscaffold-dropdown-name">Hakkımızda</div>
+                                    <div class="arsenalscaffold-dropdown-desc">Şirket tarihi ve vizyonumuz</div>
+                                </div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-dropdown-item">
+                                <div class="arsenalscaffold-dropdown-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="arsenalscaffold-dropdown-text">
+                                    <div class="arsenalscaffold-dropdown-name">Sertifikalar</div>
+                                    <div class="arsenalscaffold-dropdown-desc">Kalite belgeleri ve standartlar</div>
+                                </div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-dropdown-item">
+                                <div class="arsenalscaffold-dropdown-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="arsenalscaffold-dropdown-text">
+                                    <div class="arsenalscaffold-dropdown-name">Kariyer</div>
+                                    <div class="arsenalscaffold-dropdown-desc">Açık pozisyonlar ve başvuru</div>
+                                </div>
+                            </a>
+                            <a href="#" class="arsenalscaffold-dropdown-item">
+                                <div class="arsenalscaffold-dropdown-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="arsenalscaffold-dropdown-text">
+                                    <div class="arsenalscaffold-dropdown-name">Bayilik</div>
+                                    <div class="arsenalscaffold-dropdown-desc">Bayilik başvurusu ve şartlar</div>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">Projeler</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">Blog</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">İletişim</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="arsenalscaffold-header-actions">
+                <button class="arsenalscaffold-search-btn" id="arsenalscaffold-search-trigger">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="#" class="arsenalscaffold-cta-btn">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Teklif Al</span>
+                </a>
+                <button class="arsenalscaffold-mobile-toggle" id="arsenalscaffold-mobile-trigger">
+                    <div class="arsenalscaffold-hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search overlay -->
+    <div class="arsenalscaffold-search-overlay" id="arsenalscaffold-search-overlay">
+        <button class="arsenalscaffold-search-close" id="arsenalscaffold-search-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="arsenalscaffold-search-container">
+            <div class="arsenalscaffold-search-box">
+                <input type="text" class="arsenalscaffold-search-input" placeholder="Ürün, hizmet veya sayfa ara...">
+                <button class="arsenalscaffold-search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="arsenalscaffold-search-suggestions">
+                <span class="arsenalscaffold-search-tag">Ringlock İskele</span>
+                <span class="arsenalscaffold-search-tag">Cephe İskelesi</span>
+                <span class="arsenalscaffold-search-tag">Kiralama</span>
+                <span class="arsenalscaffold-search-tag">Kalıp Sistemleri</span>
+                <span class="arsenalscaffold-search-tag">Fiyat Listesi</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu overlay -->
+    <div class="arsenalscaffold-mobile-menu-overlay" id="arsenalscaffold-mobile-overlay"></div>
+
+    <!-- Mobile Menu -->
+    <div class="arsenalscaffold-mobile-menu" id="arsenalscaffold-mobile-menu">
+        <div class="arsenalscaffold-mobile-menu-header">
+            <a href="#" class="arsenalscaffold-logo">
+                <div class="arsenalscaffold-logo-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M3 21V9l9-6 9 6v12H3zm2-2h14V10l-7-4.67L5 10v9zm2-2h2v-4h6v4h2v-6H7v6zm4-4h2v4h-2v-4z" />
+                    </svg>
+                </div>
+            </a>
+            <button class="arsenalscaffold-mobile-close" id="arsenalscaffold-mobile-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="arsenalscaffold-mobile-nav-list">
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="index.html" class="arsenalscaffold-mobile-nav-link">Anasayfa</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Ürünler
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-cubes"></i>
+                        Cephe İskelesi
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-layer-group"></i>
+                        Kalıp İskelesi
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-industry"></i>
+                        Endüstriyel İskele
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-tools"></i>
+                        Aksesuarlar
+                    </a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Hizmetler
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-truck"></i>
+                        İskele Kiralama
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        İskele Satış
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-hard-hat"></i>
+                        Kurulum Hizmeti
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-drafting-compass"></i>
+                        Proje Tasarım
+                    </a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Kurumsal
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-building"></i>
+                        Hakkımızda
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-award"></i>
+                        Sertifikalar
+                    </a>
+                    <a href="#" class="arsenalscaffold-mobile-submenu-item">
+                        <i class="fas fa-users"></i>
+                        Kariyer
+                    </a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">Projeler</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">Blog</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">İletişim</a>
+            </li>
+        </ul>
+        <a href="#" class="arsenalscaffold-mobile-cta">
+            <i class="fas fa-file-alt"></i>
+            <span>Teklif Al</span>
+        </a>
+        <div class="arsenalscaffold-mobile-contact">
+            <a href="tel:+902121234567" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+90 (212) 123 45 67</span>
+            </a>
+            <a href="mailto:info@arsenalscaffold.com" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@arsenalscaffold.com</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Demo Content -->
+    <div class="arsenalscaffold-demo-content">
+        <div class="arsenalscaffold-demo-hero">
+            <h1>Arsenal<span>Scaffold</span> Enterprise Header</h1>
+            <p>Profesyonel mega menü özellikli, responsive ve modern tasarım. Mobil, tablet ve masaüstü cihazlarda
+                mükemmel görünüm.</p>
+        </div>
+    </div>
+
+    <script>
+        // ============================================
+        // ARSENAL SCAFFOLD - HEADER JAVASCRIPT
+        // ============================================
+
+        (function () {
+            'use strict';
+
+            // DOM Elements
+            const header = document.getElementById('arsenalscaffold-header');
+            const searchTrigger = document.getElementById('arsenalscaffold-search-trigger');
+            const searchoverlay = document.getElementById('arsenalscaffold-search-overlay');
+            const searchClose = document.getElementById('arsenalscaffold-search-close');
+            const searchInput = document.querySelector('.arsenalscaffold-search-input');
+            const searchTags = document.querySelectorAll('.arsenalscaffold-search-tag');
+            const mobileTrigger = document.getElementById('arsenalscaffold-mobile-trigger');
+            const mobileMenu = document.getElementById('arsenalscaffold-mobile-menu');
+            const mobileoverlay = document.getElementById('arsenalscaffold-mobile-overlay');
+            const mobileClose = document.getElementById('arsenalscaffold-mobile-close');
+            const mobileNavItems = document.querySelectorAll('.arsenalscaffold-mobile-nav-item.has-submenu');
+
+            // Scroll Handler - Sticky Header
+            let lastScroll = 0;
+            window.addEventListener('scroll', function () {
+                const currentScroll = window.pageYOffset;
+
+                if (currentScroll > 50) {
+                    header.classList.add('arsenalscaffold-scrolled');
+                } else {
+                    header.classList.remove('arsenalscaffold-scrolled');
+                }
+
+                lastScroll = currentScroll;
+            });
+
+            // Search overlay
+            searchTrigger.addEventListener('click', function () {
+                searchoverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                setTimeout(() => searchInput.focus(), 300);
+            });
+
+            searchClose.addEventListener('click', closeSearch);
+
+            searchoverlay.addEventListener('click', function (e) {
+                if (e.target === searchoverlay) {
+                    closeSearch();
+                }
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && searchoverlay.classList.contains('active')) {
+                    closeSearch();
+                }
+            });
+
+            function closeSearch() {
+                searchoverlay.classList.remove('active');
+                document.body.style.overflow = '';
+                searchInput.value = '';
+            }
+
+            // Search Tags Click
+            searchTags.forEach(tag => {
+                tag.addEventListener('click', function () {
+                    searchInput.value = this.textContent;
+                    searchInput.focus();
+                });
+            });
+
+            // Mobile Menu
+            mobileTrigger.addEventListener('click', function () {
+                this.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+                mobileoverlay.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            });
+
+            mobileClose.addEventListener('click', closeMobileMenu);
+            mobileoverlay.addEventListener('click', closeMobileMenu);
+
+            function closeMobileMenu() {
+                mobileTrigger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+                mobileoverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            // Mobile Submenu Toggle
+            mobileNavItems.forEach(item => {
+                const link = item.querySelector('.arsenalscaffold-mobile-nav-link');
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    // Close other open submenus
+                    mobileNavItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+
+                    item.classList.toggle('active');
+                });
+            });
+
+            // Mega Menu Category Hover Effect
+            const megaCategories = document.querySelectorAll('.arsenalscaffold-mega-category');
+            megaCategories.forEach(category => {
+                category.addEventListener('mouseenter', function () {
+                    megaCategories.forEach(cat => cat.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#') {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                });
+            });
+
+            // Window resize handler
+            let resizeTimer;
+            window.addEventListener('resize', function () {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(function () {
+                    if (window.innerWidth > 1024) {
+                        closeMobileMenu();
+                    }
+                }, 250);
+            });
+
+        })();
+    </script>
+</body>
+
+</html>

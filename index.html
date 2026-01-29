@@ -1,0 +1,740 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çelik Dilatasyon Sistemleri - Yapıların Hareket özgürlüğü</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div id="arsenalscaffold-topbar">
+        <div class="arsenalscaffold-topbar-container">
+            <div class="arsenalscaffold-topbar-left">
+                <a href="tel:+905325932706" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0532 593 27 06</span>
+                </a>
+                <a href="tel:+905443250875" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0544 325 08 75</span>
+                </a>
+                <span class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Pzt - Cmt: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="arsenalscaffold-topbar-right">
+                <div class="arsenalscaffold-social-links">
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="arsenalscaffold-lang-selector">
+                    <span>🇹🇷</span>
+                    <span>TR</span>
+                    <i class="fas fa-chevron-down" style="font-size: 10px;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="arsenalscaffold-header">
+        <div class="arsenalscaffold-header-container">
+            <!-- Logo -->
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 48px; width: auto;">
+            </a>
+
+            <!-- Navigation -->
+            <nav class="arsenalscaffold-nav">
+                <ul class="arsenalscaffold-nav-list">
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="index.html" class="arsenalscaffold-nav-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Ürünlerimiz
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Products Mega Menu -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-mega-products">
+                            <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-road"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Çelik Dilatasyon</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Zemin profilleri</div>
+                                </div>
+                            </a>
+                            <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tools"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Zemin Tamiri</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Epoksi Çözümler</div>
+                                </div>
+                            </a>
+                            <a href="su-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tint-slash"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Su Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">İzolasyon sistemleri</div>
+                                </div>
+                            </a>
+                            <a href="yangin-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-fire"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Yangın Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Koruyucu bariyerler</div>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="about.html" class="arsenalscaffold-nav-link">Hakkımızda</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="referanslar.html" class="arsenalscaffold-nav-link">Referanslar</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="blog.html" class="arsenalscaffold-nav-link">Blog</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="contact.html" class="arsenalscaffold-nav-link">İletişim</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="arsenalscaffold-header-actions">
+                <button class="arsenalscaffold-search-btn" id="arsenalscaffold-search-trigger">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="#" class="arsenalscaffold-cta-btn">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Teklif Al</span>
+                </a>
+                <button class="arsenalscaffold-mobile-toggle" id="arsenalscaffold-mobile-trigger">
+                    <div class="arsenalscaffold-hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search overlay -->
+    <div class="arsenalscaffold-search-overlay" id="arsenalscaffold-search-overlay">
+        <button class="arsenalscaffold-search-close" id="arsenalscaffold-search-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="arsenalscaffold-search-container">
+            <div class="arsenalscaffold-search-box">
+                <input type="text" class="arsenalscaffold-search-input" placeholder="Ürün, hizmet veya sayfa ara...">
+                <button class="arsenalscaffold-search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="arsenalscaffold-search-suggestions">
+                <span class="arsenalscaffold-search-tag">Zemin Profilleri</span>
+                <span class="arsenalscaffold-search-tag">Duvar Profilleri</span>
+                <span class="arsenalscaffold-search-tag">Keşif</span>
+                <span class="arsenalscaffold-search-tag">Kaplama Üstü</span>
+                <span class="arsenalscaffold-search-tag">Sızdırmazlık</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu overlay -->
+    <div class="arsenalscaffold-mobile-menu-overlay" id="arsenalscaffold-mobile-overlay"></div>
+
+    <!-- Mobile Menu -->
+    <div class="arsenalscaffold-mobile-menu" id="arsenalscaffold-mobile-menu">
+        <div class="arsenalscaffold-mobile-menu-header">
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 40px; width: auto;">
+            </a>
+            <button class="arsenalscaffold-mobile-close" id="arsenalscaffold-mobile-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="arsenalscaffold-mobile-nav-list">
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="index.html" class="arsenalscaffold-mobile-nav-link">Anasayfa</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Ürünlerimiz
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-road"></i> Çelik Dilatasyon Profilleri</a>
+                    <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-tools"></i> Zemin Tamir Epoksileri</a>
+                    <a href="su-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-tint-slash"></i> Su Yalıtımı</a>
+                    <a href="yangin-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-fire"></i> Yangın Yalıtımı</a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="about.html" class="arsenalscaffold-mobile-nav-link">Hakkımızda</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="referanslar.html" class="arsenalscaffold-mobile-nav-link">Referanslar</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="blog.html" class="arsenalscaffold-mobile-nav-link">Blog</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="contact.html" class="arsenalscaffold-mobile-nav-link">İletişim</a>
+            </li>
+        </ul>
+        <a href="#" class="arsenalscaffold-mobile-cta">
+            <i class="fas fa-file-alt"></i>
+            <span>Teklif Al</span>
+        </a>
+        <div class="arsenalscaffold-mobile-contact">
+            <a href="tel:+905325932706" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0532 593 27 06</span>
+            </a>
+            <a href="mailto:info@celikDilatasyonprofili.com" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@celikDilatasyonprofili.com</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="arsenalscaffold-hero">
+
+        <!-- Video Background -->
+        <div class="arsenalscaffold-hero-video-container">
+            <video class="arsenalscaffold-hero-video" autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80">
+                <source src="assets/videos/file.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- overlay Layers -->
+        <div class="arsenalscaffold-hero-overlay arsenalscaffold-hero-overlay-gradient"></div>
+        <div class="arsenalscaffold-hero-overlay arsenalscaffold-hero-overlay-pattern"></div>
+        <div class="arsenalscaffold-hero-overlay arsenalscaffold-hero-overlay-vignette"></div>
+        <div class="arsenalscaffold-hero-overlay arsenalscaffold-hero-overlay-glow"></div>
+
+        <!-- Floating Particles -->
+        <div class="arsenalscaffold-particles">
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+            <div class="arsenalscaffold-particle"></div>
+        </div>
+
+        <!-- Geometric Decorations -->
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-circle"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-circle arsenalscaffold-geo-circle-2"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-circle arsenalscaffold-geo-circle-3"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-line arsenalscaffold-geo-line-1"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-line arsenalscaffold-geo-line-2"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-square arsenalscaffold-geo-square-1"></div>
+        <div class="arsenalscaffold-hero-geometric arsenalscaffold-geo-square arsenalscaffold-geo-square-2"></div>
+
+        <!-- Side Social Bar -->
+        <div class="arsenalscaffold-side-social">
+            <div class="arsenalscaffold-side-line"></div>
+            <div class="arsenalscaffold-side-social-links">
+                <a href="#" class="arsenalscaffold-side-social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="arsenalscaffold-side-social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="arsenalscaffold-side-social-link"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="arsenalscaffold-side-social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="arsenalscaffold-side-line"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="arsenalscaffold-hero-content">
+
+            <!-- Left Side - Text Content -->
+            <div class="arsenalscaffold-hero-text">
+
+                <!-- Badge -->
+                <div class="arsenalscaffold-hero-badge">
+                    <div class="arsenalscaffold-hero-badge-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <span class="arsenalscaffold-hero-badge-text">2003'ten Beri Dilatasyon Uzmanı</span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="arsenalscaffold-hero-title">
+                    <span class="arsenalscaffold-hero-title-line">
+                        <span class="arsenalscaffold-hero-title-word">Yapıların</span>
+                    </span>
+                    <span class="arsenalscaffold-hero-title-line">
+                        <span class="arsenalscaffold-hero-title-word"><span
+                                class="arsenalscaffold-hero-title-highlight">Hareket</span> özgürlüğü:</span>
+                    </span>
+                    <span class="arsenalscaffold-hero-title-line">
+                        <span class="arsenalscaffold-hero-title-word">Çelik Dilatasyon Sistemleri</span>
+                    </span>
+                </h1>
+
+                <!-- Description -->
+                <p class="arsenalscaffold-hero-description">
+                    ağır yük trafiğine ve sismik hareketlere dayanıklı, uluslararası standartlarda üretilen Dilatasyon
+                    profilleri ile projelerinizi koruma altına alıyoruz. AVM, Hastane ve Endüstriyel tesisler için kesin
+                    Çözüm.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="arsenalscaffold-hero-cta">
+                    <a href="#" class="arsenalscaffold-cta-primary">
+                        <span>Hızlı Teklif Al</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="arsenalscaffold-cta-secondary">
+                        <i class="fas fa-cube"></i>
+                        <span>Ürünleri İncele</span>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="arsenalscaffold-hero-stats">
+                    <div class="arsenalscaffold-stat-item">
+                        <div class="arsenalscaffold-stat-number">
+                            <span class="arsenalscaffold-counter" data-target="500">0</span><span>+</span>
+                        </div>
+                        <div class="arsenalscaffold-stat-label">Tamamlanan Proje</div>
+                    </div>
+                    <div class="arsenalscaffold-stat-item">
+                        <div class="arsenalscaffold-stat-number">
+                            <span class="arsenalscaffold-counter" data-target="21">0</span><span>+</span>
+                        </div>
+                        <div class="arsenalscaffold-stat-label">Yıllık Deneyim</div>
+                    </div>
+                    <div class="arsenalscaffold-stat-item">
+                        <div class="arsenalscaffold-stat-number">
+                            <span class="arsenalscaffold-counter" data-target="81">0</span><span></span>
+                        </div>
+                        <div class="arsenalscaffold-stat-label">İl Genelinde Hizmet</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="arsenalscaffold-scroll-indicator">
+            <div class="arsenalscaffold-scroll-mouse">
+                <div class="arsenalscaffold-scroll-wheel"></div>
+            </div>
+            <span class="arsenalscaffold-scroll-text">Aşağı Kaydır</span>
+            <div class="arsenalscaffold-scroll-arrows">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Product Categories Section -->
+    <section class="arsenalscaffold-section">
+        <div class="arsenalscaffold-section-header">
+            <h2 class="arsenalscaffold-section-title">Profesyonel Dilatasyon Çözümleri</h2>
+            <p class="arsenalscaffold-section-desc">
+                Her türlü Yapı projesi için özel olarak tasarlanmış, uluslararası standartlara uygun Dilatasyon profil
+                sistemleri.
+            </p>
+        </div>
+
+        <div class="arsenalscaffold-categories-grid">
+            <a href="#" class="arsenalscaffold-category-card">
+                <div class="arsenalscaffold-category-icon">
+                    <i class="fas fa-road"></i>
+                </div>
+                <h3 class="arsenalscaffold-category-title">Çelik Dilatasyon Profilleri</h3>
+                <p class="arsenalscaffold-category-desc">
+                    Endüstriyel zeminlerde ağır yük trafiği, forklift ve kamyon geçişleri için tasarlanmış Modüler
+                    Çelik
+                    profil sistemleri.
+                </p>
+                <div class="arsenalscaffold-category-link">
+                    İncele <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="#" class="arsenalscaffold-category-card">
+                <div class="arsenalscaffold-category-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3 class="arsenalscaffold-category-title">Çatlak-Kırık Zemin Tamir Epoksileri</h3>
+                <p class="arsenalscaffold-category-desc">
+                    Hasar Görmüş beton zeminlerin onarımı için yüksek performanslı epoksi bazlı tamir malzemeleri.
+                </p>
+                <div class="arsenalscaffold-category-link">
+                    İncele <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="#" class="arsenalscaffold-category-card">
+                <div class="arsenalscaffold-category-icon">
+                    <i class="fas fa-tint-slash"></i>
+                </div>
+                <h3 class="arsenalscaffold-category-title">Su Yalıtımı</h3>
+                <p class="arsenalscaffold-category-desc">
+                    Yapıların su geçirgenliğini önleyen, uzun ömürlü derz bantları ve membran sistemleri.
+                </p>
+                <div class="arsenalscaffold-category-link">
+                    İncele <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <a href="#" class="arsenalscaffold-category-card">
+                <div class="arsenalscaffold-category-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3 class="arsenalscaffold-category-title">Yangın Yalıtımı</h3>
+                <p class="arsenalscaffold-category-desc">
+                    Yangın anında derzlerden geçişi engelleyen, Yangın durdurucu dolgu malzemeleri ve sistemleri.
+                </p>
+                <div class="arsenalscaffold-category-link">
+                    İncele <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Technical Features Section -->
+    <section class="arsenalscaffold-features-section">
+        <div class="arsenalscaffold-section-header">
+            <h2 class="arsenalscaffold-section-title">Neden Çelik Dilatasyon?</h2>
+            <p class="arsenalscaffold-section-desc">
+                Zorlu saha şartları ve yüksek mühendislik gereksinimleri için en doğru seçim.
+            </p>
+        </div>
+
+        <div class="arsenalscaffold-features-grid">
+            <div class="arsenalscaffold-feature-card">
+                <div class="arsenalscaffold-feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="arsenalscaffold-feature-title">yüksek Mukavemet</h3>
+                <p class="arsenalscaffold-feature-desc">
+                    304 ve 316 kalite paslanmaz Çelik kullanılarak üretilen profillerimiz korozyona ve darbeye karşı
+                    maksimum direnç sağlar.
+                </p>
+            </div>
+
+            <div class="arsenalscaffold-feature-card">
+                <div class="arsenalscaffold-feature-icon">
+                    <i class="fas fa-arrows-alt-h"></i>
+                </div>
+                <h3 class="arsenalscaffold-feature-title">Sismik Hareket</h3>
+                <p class="arsenalscaffold-feature-desc">
+                    Binanın doğal oturma ve deprem anındaki hareketlerine tam uyum sağlayan teleskopik Yapı. +/-
+                    50%'ye
+                    kadar hareket kabiliyeti.
+                </p>
+            </div>
+
+            <div class="arsenalscaffold-feature-card">
+                <div class="arsenalscaffold-feature-icon">
+                    <i class="fas fa-weight-hanging"></i>
+                </div>
+                <h3 class="arsenalscaffold-feature-title">ağır yük Kapasitesi</h3>
+                <p class="arsenalscaffold-feature-desc">
+                    Forklift, kamyon ve iş makineleri için özel tasarlanmış, 30 tona kadar nokta yük taşıma
+                    kapasitesi.
+                </p>
+            </div>
+
+            <div class="arsenalscaffold-feature-card">
+                <div class="arsenalscaffold-feature-icon">
+                    <i class="fas fa-water"></i>
+                </div>
+                <h3 class="arsenalscaffold-feature-title">Tam Sızdırmazlık</h3>
+                <p class="arsenalscaffold-feature-desc">
+                    özel bitümlü membran ve EPDM contalı sistemlerimiz ile su ve nem geçişine karşı kesin Çözüm.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 1: APPLICATION AREAS
+         ============================================ -->
+    <section class="arsenal-applications">
+        <div class="arsenal-container">
+
+            <!-- Section Header -->
+            <div class="arsenal-section-header">
+                <div class="arsenal-section-badge">
+                    <i class="fas fa-cube"></i>
+                    Uygulama Alanları
+                </div>
+                <h2 class="arsenal-section-title">
+                    Her Yapı Tipine<br><span>özel Çözümler</span>
+                </h2>
+                <p class="arsenal-section-subtitle">
+                    Dilatasyon sistemlerimiz, farklı sektörlerin benzersiz gereksinimlerini
+                    karşılamak üzere mühendislik hassasiyetiyle tasarlanmıştır.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="arsenal-cards-grid">
+
+                <!-- Card 1: Hospitals -->
+                <article class="arsenal-app-card">
+                    <span class="arsenal-card-number">01</span>
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="arsenal-card-title">Hastaneler & Sağlık Yapıları</h3>
+                    <p class="arsenal-card-desc">
+                        Steril alanlar ve yüksek sismik güvenlik gerektiren projeler için özel Çözümler.
+                    </p>
+                    <span class="arsenal-card-arrow">
+                        Detayları İncele <i class="fas fa-arrow-right"></i>
+                    </span>
+                </article>
+
+                <!-- Card 2: Shopping Centers -->
+                <article class="arsenal-app-card">
+                    <span class="arsenal-card-number">02</span>
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3 class="arsenal-card-title">AVM & Ticari Merkezler</h3>
+                    <p class="arsenal-card-desc">
+                        yoğun yaya trafiği ve estetik kapak gereksinimleri için tasarlanmış sistemler.
+                    </p>
+                    <span class="arsenal-card-arrow">
+                        Detayları İncele <i class="fas fa-arrow-right"></i>
+                    </span>
+                </article>
+
+                <!-- Card 3: Industrial -->
+                <article class="arsenal-app-card">
+                    <span class="arsenal-card-number">03</span>
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="arsenal-card-title">Endüstriyel Tesisler</h3>
+                    <p class="arsenal-card-desc">
+                        Forklift ve ağır kamyon yüklerine dayanıklı zemin profilleri ve Çözümler.
+                    </p>
+                    <span class="arsenal-card-arrow">
+                        Detayları İncele <i class="fas fa-arrow-right"></i>
+                    </span>
+                </article>
+
+                <!-- Card 4: Parking -->
+                <article class="arsenal-app-card">
+                    <span class="arsenal-card-number">04</span>
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="arsenal-card-title">Otoparklar</h3>
+                    <p class="arsenal-card-desc">
+                        Su Yalıtımı ve araç trafiğine uygun dayanıklı Dilatasyon Çözümleri.
+                    </p>
+                    <span class="arsenal-card-arrow">
+                        Detayları İncele <i class="fas fa-arrow-right"></i>
+                    </span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================
+         SECTION 2: DOCUMENT CENTER
+         ============================================ -->
+    <section class="arsenal-documents">
+        <div class="arsenal-docs-grid-overlay"></div>
+
+        <div class="arsenal-container">
+            <div class="arsenal-docs-content">
+
+                <!-- Text Content -->
+                <div class="arsenal-docs-text">
+                    <div class="arsenal-docs-badge">
+                        <i class="fas fa-folder-open"></i>
+                        Teknik dökümanlar
+                    </div>
+                    <h2 class="arsenal-docs-title">
+                        Projeniz için<br><span>Teknik Destek</span>
+                    </h2>
+                    <p class="arsenal-docs-desc">
+                        Mimari Detaylar, CAD Çizimleri ve teknik şartnamelere anında ulaşın.
+                        mühendislik ekibiniz için hazırlanmış kapsamlı teknik döküman arşivimizi keşfedin.
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="arsenal-docs-buttons">
+                        <a href="#" class="arsenal-btn-primary">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>Katalog İndir (PDF)</span>
+                        </a>
+                        <a href="#" class="arsenal-btn-secondary">
+                            <i class="fas fa-drafting-compass"></i>
+                            <span>DWG/CAD Dosyaları</span>
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="arsenal-docs-stats">
+                        <div class="arsenal-stat-item">
+                            <div class="arsenal-stat-number">150<span>+</span></div>
+                            <div class="arsenal-stat-label">CAD Çizimi</div>
+                        </div>
+                        <div class="arsenal-stat-item">
+                            <div class="arsenal-stat-number">48<span>+</span></div>
+                            <div class="arsenal-stat-label">Ürün Kataloğu</div>
+                        </div>
+                        <div class="arsenal-stat-item">
+                            <div class="arsenal-stat-number">24<span>/7</span></div>
+                            <div class="arsenal-stat-label">Online Erişim</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Element -->
+                <div class="arsenal-docs-visual">
+                    <div class="arsenal-docs-graphic">
+                        <div class="arsenal-graphic-ring"></div>
+                        <div class="arsenal-graphic-ring"></div>
+                        <div class="arsenal-graphic-ring"></div>
+                        <div class="arsenal-graphic-center">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="arsenalscaffold-footer">
+        <div class="arsenalscaffold-footer-container">
+            <div class="arsenalscaffold-footer-brand">
+                <a href="index.html" class="arsenalscaffold-footer-logo">
+                    <img src="assets/images/logo.png" alt="Çelik Dilatasyon"
+                        style="height: 48px; width: auto; margin-bottom: 16px;">
+                </a>
+                <p class="arsenalscaffold-footer-desc">
+                    30 Yılı aşkın süredir Yapı sektöründe ağır yük Dilatasyon profilleri, duvar ve tavan profilleri ve
+                    sızdırmazlık Çözümleri üretiyoruz.
+                </p>
+                <div class="arsenalscaffold-footer-social">
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Hızlı Erişim</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="index.html"
+                            class="arsenalscaffold-footer-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-footer-item"><a href="about.html"
+                            class="arsenalscaffold-footer-link">Hakkımızda</a>
+                    </li>
+                    <li class="arsenalscaffold-footer-item"><a href="referanslar.html"
+                            class="arsenalscaffold-footer-link">Referanslar</a>
+                    </li>
+                    <li class="arsenalscaffold-footer-item"><a href="blog.html"
+                            class="arsenalscaffold-footer-link">Blog</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="contact.html"
+                            class="arsenalscaffold-footer-link">İletişim</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Ürünlerimiz</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="celik-dilatasyon-profilleri.html"
+                            class="arsenalscaffold-footer-link">Çelik Dilatasyon Profilleri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="zemin-tamir-epoksileri.html"
+                            class="arsenalscaffold-footer-link">Zemin Tamir Epoksileri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="su-yalitimi.html"
+                            class="arsenalscaffold-footer-link">Su Yalıtımı</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="yangin-yalitimi.html"
+                            class="arsenalscaffold-footer-link">Yangın Yalıtımı</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="referanslar.html"
+                            class="arsenalscaffold-footer-link">Referanslarımız</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">İletişim</h4>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Adres</strong>
+                        <span>İkitelli O.S.B. Sefaköy San. Sit. 4.Blok No:28<br>Başakşehir / İstanbul</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Telefon</strong>
+                        <span>0532 593 27 06 / 0544 325 08 75</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>E-mail</strong>
+                        <span>info@celikDilatasyonprofili.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="arsenalscaffold-footer-bottom">
+            <p>&copy; 2024 Fensel Yapı San. ve Tic. Ltd. Şti. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

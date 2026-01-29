@@ -1,0 +1,1109 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çelik Dilatasyon Profilleri - Fensel Yapı</title>
+    <meta name="description"
+        content="Endüstriyel zeminler için 5 cm, 10 cm, 15 cm ve 20 cm boşluk için Çelik Dilatasyon profilleri. ağır yük trafiği ve forklift geçişleri için tasarlanmış Modüler sistemler.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* ===== Breadcrumb ===== */
+        .arsenal-breadcrumb {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 16px 0;
+            margin-top: 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .arsenal-breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .arsenal-breadcrumb a {
+            color: var(--arsenal-gray-600);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .arsenal-breadcrumb a:hover {
+            color: var(--arsenal-primary);
+        }
+
+        .arsenal-breadcrumb span {
+            color: var(--arsenal-gray-400);
+            font-size: 14px;
+        }
+
+        .arsenal-breadcrumb-current {
+            color: var(--arsenal-secondary) !important;
+            font-weight: 600;
+        }
+
+        /* ===== Product Hero ===== */
+        .arsenal-product-hero {
+            background:
+                linear-gradient(135deg, rgba(13, 21, 32, 0.97) 0%, rgba(30, 48, 65, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80') center/cover no-repeat;
+            padding: 100px 0 120px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenal-product-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(ellipse at 20% 30%, rgba(0, 147, 8, 0.2) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(30, 60, 90, 0.3) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .arsenal-product-hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: linear-gradient(to top, rgba(13, 21, 32, 0.8), transparent);
+            pointer-events: none;
+        }
+
+        .arsenal-product-hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .arsenal-product-hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--arsenal-white);
+            margin-bottom: 24px;
+            line-height: 1.1;
+            text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .arsenal-product-hero-content h1 span {
+            color: var(--arsenal-primary);
+            display: block;
+        }
+
+        .arsenal-product-hero-content p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 36px;
+            max-width: 540px;
+        }
+
+        .arsenal-product-hero-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .arsenal-product-hero-feature {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 14px 22px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--arsenal-white);
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-product-hero-feature:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .arsenal-product-hero-feature i {
+            color: var(--arsenal-primary);
+            font-size: 18px;
+        }
+
+        .arsenal-product-hero-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .arsenal-product-hero-icon {
+            width: 320px;
+            height: 320px;
+            background: linear-gradient(135deg, rgba(0, 147, 8, 0.15) 0%, rgba(0, 147, 8, 0.05) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 140px;
+            color: var(--arsenal-primary);
+            position: relative;
+            animation: pulse 3s ease-in-out infinite;
+            box-shadow:
+                0 0 80px rgba(0, 147, 8, 0.2),
+                inset 0 0 60px rgba(0, 147, 8, 0.1);
+        }
+
+        .arsenal-product-hero-icon::before {
+            content: '';
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            border: 2px solid rgba(0, 147, 8, 0.2);
+            border-radius: 50%;
+            animation: rotate 20s linear infinite;
+        }
+
+        .arsenal-product-hero-icon::after {
+            content: '';
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border: 1px dashed rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: rotate 30s linear infinite reverse;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.03);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ===== Products Grid ===== */
+        .arsenal-products-list {
+            padding: 100px 0;
+            background: var(--arsenal-gray-100);
+        }
+
+        .arsenal-products-list-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .arsenal-section-title {
+            font-family: var(--font-heading);
+            font-size: 40px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-section-subtitle {
+            font-size: 17px;
+            color: var(--arsenal-gray-600);
+        }
+
+        .arsenal-products-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .arsenal-product-item {
+            background: var(--arsenal-white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--arsenal-shadow-sm);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .arsenal-product-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .arsenal-product-item-image {
+            height: 240px;
+            background: linear-gradient(135deg, var(--arsenal-secondary) 0%, #2a3f55 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .arsenal-product-item-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent);
+            z-index: 1;
+        }
+
+        .arsenal-product-item-icon {
+            font-size: 80px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .arsenal-product-item-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--arsenal-primary);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .arsenal-product-item-content {
+            padding: 30px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .arsenal-product-item-title {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 12px;
+        }
+
+        .arsenal-product-item-code {
+            font-size: 14px;
+            color: var(--arsenal-primary);
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .arsenal-product-item-desc {
+            font-size: 15px;
+            color: var(--arsenal-gray-600);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .arsenal-product-item-specs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .arsenal-product-item-spec {
+            background: var(--arsenal-gray-100);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .arsenal-product-item-spec-label {
+            font-size: 11px;
+            color: var(--arsenal-gray-500);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .arsenal-product-item-spec-value {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            color: var(--arsenal-secondary);
+            font-weight: 600;
+        }
+
+        .arsenal-product-item-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--arsenal-primary);
+            color: white;
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+
+        .arsenal-product-item-btn:hover {
+            background: #c41b22;
+        }
+
+        .arsenal-product-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .arsenal-product-doc-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: transparent;
+            border: 1px solid var(--arsenal-gray-300);
+            color: var(--arsenal-gray-600);
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+
+        .arsenal-product-doc-btn:hover {
+            border-color: var(--arsenal-primary);
+            color: var(--arsenal-primary);
+            background: rgba(0, 147, 8, 0.05);
+        }
+
+        /* ===== Features Section ===== */
+        .arsenal-features-section {
+            padding: 100px 0;
+            background: var(--arsenal-white);
+        }
+
+        .arsenal-features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .arsenal-features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .arsenal-feature-card {
+            text-align: center;
+            padding: 40px 24px;
+            background: var(--arsenal-gray-100);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--arsenal-shadow-md);
+        }
+
+        .arsenal-feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--arsenal-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: white;
+            margin: 0 auto 20px;
+        }
+
+        .arsenal-feature-title {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            color: var(--arsenal-secondary);
+            margin-bottom: 10px;
+        }
+
+        .arsenal-feature-text {
+            font-size: 14px;
+            color: var(--arsenal-gray-600);
+            line-height: 1.6;
+        }
+
+        /* ===== CTA Section ===== */
+        .arsenal-cta-section {
+            padding: 80px 24px;
+            background: var(--arsenal-gradient-dark);
+            text-align: center;
+        }
+
+        .arsenal-cta-title {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            color: var(--arsenal-white);
+            margin-bottom: 16px;
+        }
+
+        .arsenal-cta-text {
+            font-size: 18px;
+            color: var(--arsenal-gray-400);
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .arsenal-cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .arsenal-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--arsenal-primary);
+            color: white;
+            padding: 18px 36px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 17px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .arsenal-cta-btn:hover {
+            background: #c41b22;
+            transform: translateY(-3px);
+        }
+
+        .arsenal-cta-btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .arsenal-cta-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1024px) {
+            .arsenal-product-hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .arsenal-product-hero-features {
+                justify-content: center;
+            }
+
+            .arsenal-product-hero-image {
+                display: none;
+            }
+
+            .arsenal-features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .arsenal-products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .arsenal-features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .arsenal-product-pdf-container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .arsenal-pdf-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #d32f2f;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .arsenal-pdf-btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        .arsenal-pdf-btn i {
+            font-size: 48px;
+            margin-bottom: 8px;
+            /* background: #fff; border-radius: 4px; padding: 2px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); */
+        }
+
+        .arsenal-pdf-btn span {
+            font-size: 14px;
+            font-weight: 700;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div id="arsenalscaffold-topbar">
+        <div class="arsenalscaffold-topbar-container">
+            <div class="arsenalscaffold-topbar-left">
+                <a href="tel:+905325932706" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0532 593 27 06</span>
+                </a>
+                <a href="tel:+905443250875" class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0544 325 08 75</span>
+                </a>
+                <span class="arsenalscaffold-topbar-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Pzt - Cmt: 08:00 - 18:00</span>
+                </span>
+            </div>
+            <div class="arsenalscaffold-topbar-right">
+                <div class="arsenalscaffold-social-links">
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header id="arsenalscaffold-header">
+        <div class="arsenalscaffold-header-container">
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 48px; width: auto;">
+            </a>
+
+            <nav class="arsenalscaffold-nav">
+                <ul class="arsenalscaffold-nav-list">
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="index.html" class="arsenalscaffold-nav-link">Anasayfa</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="#" class="arsenalscaffold-nav-link">
+                            Ürünlerimiz
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <!-- Products Mega Menu -->
+                        <div class="arsenalscaffold-mega-menu arsenalscaffold-mega-products">
+                            <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-road"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Çelik Dilatasyon</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Zemin profilleri</div>
+                                </div>
+                            </a>
+                            <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tools"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Zemin Tamiri</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Epoksi Çözümler</div>
+                                </div>
+                            </a>
+                            <a href="su-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-tint-slash"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Su Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">İzolasyon sistemleri</div>
+                                </div>
+                            </a>
+                            <a href="yangin-yalitimi.html" class="arsenalscaffold-mega-product">
+                                <div class="arsenalscaffold-mega-product-img"><i class="fas fa-fire"></i>
+                                </div>
+                                <div class="arsenalscaffold-mega-product-info">
+                                    <div class="arsenalscaffold-mega-product-name">Yangın Yalıtımı</div>
+                                    <div class="arsenalscaffold-mega-product-desc">Koruyucu bariyerler</div>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="about.html" class="arsenalscaffold-nav-link">Hakkımızda</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="referanslar.html" class="arsenalscaffold-nav-link">Referanslar</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="blog.html" class="arsenalscaffold-nav-link">Blog</a>
+                    </li>
+                    <li class="arsenalscaffold-nav-item">
+                        <a href="contact.html" class="arsenalscaffold-nav-link">İletişim</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="arsenalscaffold-header-actions">
+                <a href="contact.html" class="arsenalscaffold-cta-btn">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Teklif Al</span>
+                </a>
+                <button class="arsenalscaffold-mobile-toggle" id="arsenalscaffold-mobile-trigger">
+                    <div class="arsenalscaffold-hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="arsenal-breadcrumb">
+        <div class="arsenal-breadcrumb-container">
+            <a href="index.html">Anasayfa</a>
+            <span>/</span>
+            <span class="arsenal-breadcrumb-current">Çelik Dilatasyon Profilleri</span>
+        </div>
+    </nav>
+
+    <!-- Product Hero -->
+    <section class="arsenal-product-hero">
+        <div class="arsenal-product-hero-container">
+            <div class="arsenal-product-hero-content">
+                <h1><span>Çelik Dilatasyon</span> Profilleri</h1>
+                <p>
+                    Endüstriyel zeminlerde ağır yük trafiği, forklift ve kamyon geçişleri için tasarlanmış Modüler Çelik
+                    profil sistemleri. 5 cm'den 20 cm'ye kadar farklı derz boşlukları için çözümler sunuyoruz.
+                </p>
+                <div class="arsenal-product-hero-features">
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-truck"></i>
+                        <span>Ağır Yük Trafiği</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-industry"></i>
+                        <span>Fabrika & Depo</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-cogs"></i>
+                        <span>Modüler Tasarım</span>
+                    </div>
+                    <div class="arsenal-product-hero-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>10+ Yıl Garanti</span>
+                    </div>
+                </div>
+            </div>
+            <div class="arsenal-product-hero-image">
+                <div class="arsenal-product-hero-icon">
+                    <i class="fas fa-road"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products List -->
+    <section class="arsenal-products-list">
+        <div class="arsenal-products-list-container">
+            <div class="arsenal-section-header">
+                <h2 class="arsenal-section-title">Profil Çeşitlerimiz</h2>
+                <p class="arsenal-section-subtitle">Farklı derz boşlukları için tasarlanmış çelik profil seçenekleri</p>
+            </div>
+
+            <div class="arsenal-products-grid">
+
+                <!-- Product 1: F200-STL -->
+                <!-- Product 1: F200-STL -->
+                <div class="arsenal-product-item">
+                    <div style="padding: 24px 24px 0 24px;">
+                        <h3 class="arsenal-product-item-title" style="font-size:22px; margin-bottom:10px;">20 cm Boşluk
+                            için Çelik Dilatasyon Profilleri</h3>
+                        <p class="arsenal-product-item-desc" style="margin-bottom:20px; color:#666;">
+                            20 cm derz boşlukları için geliştirilmiş, yüksek yük kapasiteli, ağır yük trafiğine
+                            dayanıklı çelik profil.
+                        </p>
+                    </div>
+                    <div
+                        style="display:flex; padding: 0 24px 24px 24px; gap: 30px; align-items:center; flex-wrap:wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <img src="assets/img/products/f200.jpg" alt="F200-STL Çelik Dilatasyon"
+                                style="width:100%; border-radius:8px; display:block;">
+                        </div>
+                        <div class="arsenal-product-pdf-container" style="flex: 0 0 auto;">
+                            <!-- PDF 1 -->
+                            <a href="https://d25tea7qfcsjlw.cloudfront.net/10749/kicerik/101571/121296.pdf"
+                                target="_blank" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F200-STL</span>
+                            </a>
+                            <!-- PDF 2 (Placeholder) -->
+                            <a href="#" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F200-STL A</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: F150-STL -->
+                <!-- Product 2: F150-STL -->
+                <div class="arsenal-product-item">
+                    <div style="padding: 24px 24px 0 24px;">
+                        <h3 class="arsenal-product-item-title" style="font-size:22px; margin-bottom:10px;">15 cm Boşluk
+                            için Çelik Dilatasyon Profilleri</h3>
+                        <p class="arsenal-product-item-desc" style="margin-bottom:20px; color:#666;">
+                            15 cm derz boşlukları için ideal, yüksek daşanımlı ve uzun ÖmürlÜ zemin profili.
+                        </p>
+                    </div>
+                    <div
+                        style="display:flex; padding: 0 24px 24px 24px; gap: 30px; align-items:center; flex-wrap:wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <img src="assets/img/products/f150.jpg" alt="F150-STL Çelik Dilatasyon"
+                                style="width:100%; border-radius:8px; display:block;">
+                        </div>
+                        <div class="arsenal-product-pdf-container" style="flex: 0 0 auto;">
+                            <!-- PDF 1 (Request) -->
+                            <a href="contact.html?product=F150-STL" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F150-STL</span>
+                            </a>
+                            <!-- PDF 2 (Placeholder) -->
+                            <a href="#" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F150-STL A</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: F100-STL -->
+                <!-- Product 3: F100-STL -->
+                <div class="arsenal-product-item">
+                    <div style="padding: 24px 24px 0 24px;">
+                        <h3 class="arsenal-product-item-title" style="font-size:22px; margin-bottom:10px;">10 cm Boşluk
+                            için Çelik Dilatasyon Profilleri</h3>
+                        <p class="arsenal-product-item-desc" style="margin-bottom:20px; color:#666;">
+                            10 cm derz aÇıklıkları için tasarlanmış, forklift ve araç trafiğine uygun ekonomik ÇÖzÜm.
+                        </p>
+                    </div>
+                    <div
+                        style="display:flex; padding: 0 24px 24px 24px; gap: 30px; align-items:center; flex-wrap:wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <img src="assets/img/products/f100.jpg" alt="F100-STL Çelik Dilatasyon"
+                                style="width:100%; border-radius:8px; display:block;">
+                        </div>
+                        <div class="arsenal-product-pdf-container" style="flex: 0 0 auto;">
+                            <!-- PDF 1 -->
+                            <a href="https://d25tea7qfcsjlw.cloudfront.net/10749/kicerik/101571/61819.pdf"
+                                target="_blank" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F100-STL</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: F050-STL -->
+                <!-- Product 4: F050-STL -->
+                <div class="arsenal-product-item">
+                    <div style="padding: 24px 24px 0 24px;">
+                        <h3 class="arsenal-product-item-title" style="font-size:22px; margin-bottom:10px;">5 cm Boşluk
+                            için Çelik Dilatasyon Profilleri</h3>
+                        <p class="arsenal-product-item-desc" style="margin-bottom:20px; color:#666;">
+                            5 cm derz boşlukları için kompakt tasarım, kolaş montaj ve estetik GörÜnÜm sunan profil.
+                        </p>
+                    </div>
+                    <div
+                        style="display:flex; padding: 0 24px 24px 24px; gap: 30px; align-items:center; flex-wrap:wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <img src="assets/img/products/f050.jpg" alt="F050-STL Çelik Dilatasyon"
+                                style="width:100%; border-radius:8px; display:block;">
+                        </div>
+                        <div class="arsenal-product-pdf-container" style="flex: 0 0 auto;">
+                            <!-- PDF 1 (Request) -->
+                            <a href="contact.html?product=F050-STL" class="arsenal-pdf-btn">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>F050-STL</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="arsenal-features-section">
+        <div class="arsenal-features-container">
+            <div class="arsenal-section-header">
+                <h2 class="arsenal-section-title">Neden Çelik Dilatasyon Profilleri?</h2>
+                <p class="arsenal-section-subtitle">Ürünlerimizin Öne Çıkan Özellikleri</p>
+            </div>
+
+            <div class="arsenal-features-grid">
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-weight-hanging"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">ağır yük Kapasitesi</h3>
+                    <p class="arsenal-feature-text">Forklift ve kamyon trafiğine dayanıklı, yüksek kapasiteli tasarım.
+                    </p>
+                </div>
+
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">Modüler Sistem</h3>
+                    <p class="arsenal-feature-text">10 Yıl sonra bile parÇa deşişimi Yapılabilir Modüler tasarım.</p>
+                </div>
+
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">Kolaş Montaj</h3>
+                    <p class="arsenal-feature-text">Hızlı ve pratik kurulum ile zaman tasarrufu saşlar.</p>
+                </div>
+
+                <div class="arsenal-feature-card">
+                    <div class="arsenal-feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="arsenal-feature-title">Uzun -mÜr</h3>
+                    <p class="arsenal-feature-text">yüksek kaliteli Çelik malzeme ile uzun Yıllar kullanım.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="arsenal-cta-section">
+        <h2 class="arsenal-cta-title">Projeniz için Teklif Alın</h2>
+        <p class="arsenal-cta-text">
+            Uzman ekibimiz projenizi inceleşip en uygun Çelik Dilatasyon profili ÇÖzÜmÜnÜ sunmak için hazır.
+        </p>
+        <div class="arsenal-cta-buttons">
+            <a href="contact.html" class="arsenal-cta-btn">
+                <i class="fas fa-phone"></i>
+                <span>Teklif İste</span>
+            </a>
+            <a href="urunler.html" class="arsenal-cta-btn arsenal-cta-btn-secondary">
+                <i class="fas fa-arrow-left"></i>
+                <span>TÜm Ürünler</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="arsenalscaffold-footer">
+        <div class="arsenalscaffold-footer-container">
+            <div class="arsenalscaffold-footer-brand">
+                <a href="index.html" class="arsenalscaffold-footer-logo">
+                    <img src="assets/images/logo.png" alt="Çelik Dilatasyon"
+                        style="height: 48px; width: auto; margin-bottom: 16px;">
+                </a>
+                <p class="arsenalscaffold-footer-desc">
+                    2003 Yılından beri endüstriyel zeminler için çelik dilatasyon profilleri, zemin tamir epoksileri, su
+                    ve yangın yalıtımı çözümleri üretiyoruz.
+                </p>
+                <div class="arsenalscaffold-footer-social">
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="arsenalscaffold-footer-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Hızlı Erişim</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="index.html"
+                            class="arsenalscaffold-footer-link">Anasayfa</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="about.html"
+                            class="arsenalscaffold-footer-link">Hakkımızda</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="referanslar.html"
+                            class="arsenalscaffold-footer-link">Referanslar</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="blog.html"
+                            class="arsenalscaffold-footer-link">Blog</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="contact.html"
+                            class="arsenalscaffold-footer-link">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">Ürünlerimiz</h4>
+                <ul class="arsenalscaffold-footer-list">
+                    <li class="arsenalscaffold-footer-item"><a href="celik-dilatasyon-profilleri.html"
+                            class="arsenalscaffold-footer-link">Çelik Dilatasyon Profilleri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="zemin-tamir-epoksileri.html"
+                            class="arsenalscaffold-footer-link">Zemin Tamir Epoksileri</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="su-yalitimi.html"
+                            class="arsenalscaffold-footer-link">Su Yalıtımı</a></li>
+                    <li class="arsenalscaffold-footer-item"><a href="yangin-yalitimi.html"
+                            class="arsenalscaffold-footer-link">Yangın Yalıtımı</a></li>
+                </ul>
+            </div>
+
+            <div class="arsenalscaffold-footer-col">
+                <h4 class="arsenalscaffold-footer-title">İletişim</h4>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Adres</strong>
+                        <span>İkitelli O.S.B. Sefaköy San. Sit. 4.Blok No:28<br>Başakşehir / İstanbul</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>Telefon</strong>
+                        <span>0532 593 27 06 / 0544 325 08 75</span>
+                    </div>
+                </div>
+                <div class="arsenalscaffold-footer-contact-item">
+                    <div class="arsenalscaffold-footer-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="arsenalscaffold-footer-contact-text">
+                        <strong>E-mail</strong>
+                        <span>info@celikDilatasyonprofili.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="arsenalscaffold-footer-bottom">
+            <p>&copy; 2024 Fensel Yapı San. ve Tic. Ltd. Şti. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="arsenalscaffold-mobile-menu" id="arsenalscaffold-mobile-menu">
+        <div class="arsenalscaffold-mobile-menu-header">
+            <a href="index.html" class="arsenalscaffold-logo">
+                <img src="assets/images/logo.png" alt="Çelik Dilatasyon" style="height: 40px; width: auto;">
+            </a>
+            <button class="arsenalscaffold-mobile-close" id="arsenalscaffold-mobile-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="arsenalscaffold-mobile-nav-list">
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="index.html" class="arsenalscaffold-mobile-nav-link">Ana Sayfa</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item has-submenu">
+                <a href="#" class="arsenalscaffold-mobile-nav-link">
+                    Ürünlerimiz
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="arsenalscaffold-mobile-submenu">
+                    <a href="celik-dilatasyon-profilleri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-road"></i> Çelik Dilatasyon</a>
+                    <a href="zemin-tamir-epoksileri.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-tools"></i> Zemin Tamiri</a>
+                    <a href="su-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i class="fas fa-water"></i>
+                        Su Yalıtımı</a>
+                    <a href="yangin-yalitimi.html" class="arsenalscaffold-mobile-submenu-item"><i
+                            class="fas fa-fire-extinguisher"></i> Yangın Yalıtımı</a>
+                </div>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="about.html" class="arsenalscaffold-mobile-nav-link">Hakkımızda</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="referanslar.html" class="arsenalscaffold-mobile-nav-link">Referanslar</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="blog.html" class="arsenalscaffold-mobile-nav-link">Blog</a>
+            </li>
+            <li class="arsenalscaffold-mobile-nav-item">
+                <a href="contact.html" class="arsenalscaffold-mobile-nav-link">İletişim</a>
+            </li>
+        </ul>
+        <a href="contact.html" class="arsenalscaffold-mobile-cta">
+            <i class="fas fa-file-alt"></i>
+            <span>Teklif Al</span>
+        </a>
+        <div class="arsenalscaffold-mobile-contact">
+            <a href="tel:+905325932706" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0532 593 27 06</span>
+            </a>
+            <a href="tel:+905443250875" class="arsenalscaffold-mobile-contact-item">
+                <i class="fas fa-phone"></i>
+                <span>0544 325 08 75</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

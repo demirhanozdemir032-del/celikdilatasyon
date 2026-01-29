@@ -1,0 +1,118 @@
+/* ============================================
+   MEGA MENU - PREMIUM STYLE
+   ============================================ */
+
+.arsenalscaffold-mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--arsenal-white);
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    padding: 16px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    z-index: 1000;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    min-width: 600px;
+    /* Compact width for better fit */
+}
+
+.arsenalscaffold-nav-item:hover .arsenalscaffold-mega-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Products Grid Layout */
+.arsenalscaffold-mega-products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 Columns for horizontal layout */
+    gap: 12px;
+}
+
+/* Product Item Card */
+.arsenalscaffold-mega-product {
+    display: flex;
+    flex-direction: column;
+    /* Stack icon and text */
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 14px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: var(--arsenal-gray-100);
+    /* Light background for cards */
+    border: 1px solid transparent;
+}
+
+.arsenalscaffold-mega-product:hover {
+    background: var(--arsenal-white);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    border-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Product Icon */
+.arsenalscaffold-mega-product-img {
+    width: 52px;
+    height: 52px;
+    background: var(--arsenal-white);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--arsenal-primary);
+    font-size: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.arsenalscaffold-mega-product:hover .arsenalscaffold-mega-product-img {
+    background: var(--arsenal-gradient-primary);
+    color: var(--arsenal-white);
+    transform: scale(1.1) rotate(-5deg);
+}
+
+/* Product Info */
+.arsenalscaffold-mega-product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.arsenalscaffold-mega-product-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--arsenal-secondary);
+    transition: color 0.3s;
+}
+
+.arsenalscaffold-mega-product:hover .arsenalscaffold-mega-product-name {
+    color: var(--arsenal-primary);
+}
+
+.arsenalscaffold-mega-product-desc {
+    font-size: 12px;
+    color: var(--arsenal-gray-500);
+    line-height: 1.3;
+}
+
+/* Pointer Arrow on top */
+.arsenalscaffold-mega-menu::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 12px;
+    height: 12px;
+    background: var(--arsenal-white);
+    border-left: 1px solid rgba(0, 0, 0, 0.05);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
